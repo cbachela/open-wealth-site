@@ -22,6 +22,7 @@ p{margin:0 0 14px;max-width:68ch}a{color:var(--g)}.nt{color:var(--mut);font-size
 nav{background:var(--deep);color:#fff;padding:0 max(5vw,16px)}nav>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px}
 nav a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}nav b{font:700 19px "Inter Tight",Inter,sans-serif}
 nav span{display:flex;gap:clamp(14px,2.4vw,28px)}nav span a{font-size:15px;border-bottom:3px solid transparent;border-top:3px solid transparent}nav span a[aria-current]{border-bottom-color:var(--co)}
+.empty{min-height:62vh}#n2{background:#00352d}#n2 a{min-height:44px}#n2 span{justify-content:flex-start}
 .hero{background:var(--deep);color:#fff;padding-block:clamp(16px,2vw,28px) clamp(28px,3vw,44px)}
 .hero>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 32px;align-items:center}
 .hero p{font-size:18px;color:#dcebe3}.hero .nt{color:#b9d2c7;font-size:14px;margin:14px 0 0}
@@ -53,15 +54,22 @@ dl{margin:0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap
 footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size:14px}footer a{color:#fff}footer p{max-width:80ch}
 @media(max-width:570px){.wd{display:none}}
 @media(max-width:900px){.hero>div{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ctl .s,.ctl label:has(.seg){grid-column:1/-1}.ctl select,.s input{width:100%}.row{grid-template-columns:124px minmax(0,1fr);gap:10px;font-size:14px}nav>div{padding-top:4px}nav span{width:100%;justify-content:space-between}
+@media(max-width:600px){.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ctl .s,.ctl label:has(.seg){grid-column:1/-1}.ctl select,.s input{width:100%}.row{grid-template-columns:124px minmax(0,1fr);gap:10px;font-size:14px}nav>div{padding-top:4px}nav span{width:100%;justify-content:space-between}#n2 span{justify-content:space-between}#n2>div{padding-top:0}
 .stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:112px minmax(0,1fr)}.stack td::before{content:attr(data-l);color:var(--mut)}.stack td:first-child{display:block;font-size:16px}.stack td:first-child::before{content:none}.pill{place-self:start}
 .seg{width:100%}.seg button{flex:1;padding:0 5px;font-size:14px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}.tv{grid-template-columns:112px minmax(0,1fr) 36px}}
 </style></head><body>
-<nav aria-label="Main"><div><a href="#home"><b>Open Wealth</b></a><span><a href="#taxonomy">Taxonomy</a><a href="#signals">Signals</a><a href="#method">Method</a></span></div></nav>
+<nav aria-label="Main"><div><a href="#factors"><b>Open Wealth</b></a><span id="n1"><a href="#about">About me</a><a href="#factors">Factors</a><a href="#blogs">Blogs</a></span></div></nav>
+<nav id="n2" aria-label="Factors"><div><span><a href="#factors">Overview</a><a href="#taxonomy">Taxonomy</a><a href="#signals">Signals</a><a href="#method">Method</a></span></div></nav>
 <noscript><p class="band">This site draws its tree and tables with JavaScript. The full list is also available as <a href="signals.csv">CSV</a> and <a href="signals.xlsx">Excel</a>.</p></noscript>
 <main id="main" tabindex="-1" style="outline:none">
 
-<div data-v="home">
+<div data-v="about" hidden><section class="band empty"><div>
+<h1>About me</h1><p>An introduction will follow here.</p></div></section></div>
+
+<div data-v="blogs" hidden><section class="band empty"><div>
+<h1>Blogs</h1><p>No posts yet. The first one will appear here.</p></div></section></div>
+
+<div data-v="factors">
 <section class="band hero"><div>
 <div><h1>692 stock signals in one taxonomy</h1>
 <p>Research and practice have produced hundreds of measures that claim to predict stock returns. This site sorts them into 16 themes and 63 categories, and gives each one a definition, a formula and, where it exists, the evidence.</p>
@@ -190,7 +198,7 @@ function draw(){
  const q=$('tq').value.trim().toLowerCase(),me=+$('te').value,box=$('tree').parentNode.clientWidth;if(!box)return;const narrow=box<560;
  const hit=n=>q&&(n.s.toLowerCase().includes(q)||(n.d&&n.d.i.toLowerCase()==q));
  const cnt=(n,ok)=>{ok=ok||!q||hit(n);n.exp=false;if(n.d){n.c=ok&&n.d.e>=me?1:0;return n.c}n.c=0;n.ch.forEach(c=>{n.c+=cnt(c,ok);if(q&&c.c&&(hit(c)||c.exp))n.exp=true});return n.c};cnt(root,false);
- const H=narrow?32:24,rows=[];let y=narrow?18:44,h='',ln='';const pa=new Set(anc(sel).map(n=>n.k));
+ const H=narrow?32:24,rows=[];let y=narrow?18:44,h='',ln='';const links=[];const pa=new Set(anc(sel).map(n=>n.k));
  const vis=n=>n.ch.filter(c=>c.c),isO=n=>!n.d&&(open.has(n.k)||n.exp);
  const lay=n=>{const c=isO(n)?vis(n):[];if(narrow){n.y=y;y+=H;c.forEach(lay)}else if(c.length){c.forEach(lay);n.y=(c[0].y+c[c.length-1].y)/2;if(n.dep==1)y+=10;if(n.dep==0)y+=14}else{n.y=y;y+=H}rows.push(n)};vis(root).forEach(lay);
  const deep=Math.max(0,...rows.map(n=>n.dep)),W=narrow?box:Math.max(box,[260,340,590,840,1160][deep]),xs=n=>narrow?4+n.dep*14:X[n.dep],cv=document.createElement('canvas').getContext('2d');
@@ -203,9 +211,9 @@ function draw(){
   h+=`<g class="n d${n.dep}" tabindex="0" role="${n.d?'link':'button'}" ${n.d?'':`aria-expanded="${isO(n)}"`} data-k="${E(n.k)}" aria-label="${E(LN[n.dep]+': '+n.s+(n.d?'':', '+n.c+' signals'))}"><title>${E(n.s)}</title><rect x="${x-4}" y="${n.y-(two?20:11)}" width="${n.w+8}" height="${two?40:22}" fill="${on?'var(--hl)':'var(--bg)'}"/>`+
   (n.d?`<circle cx="${x+4}" cy="${n.y}" r="3.5" fill="${n.d.e>=4?'var(--g)':'none'}" stroke="var(--g)"/>`:lead?`<text x="${x}" y="${n.y}">${isO(n)?'−':'+'}</text>`:'')+
   L.map((t,i)=>`<text x="${x+lead}" y="${n.y+(two?(i?9:-9):0)}">${E(t)}${i==L.length-1&&ct?`<tspan class="c" dx="5">${n.c}</tspan>`:''}</text>`).join('')+'</g>';
-  const u=n.up;if(u.dep>=0){const st=on&&pa.has(u.k),sw=st?3:narrow?1:Math.max(1,Math.min(14,n.c/11));
-   ln+=narrow?`<path d="M${xs(u)+4} ${u.y+11}V${n.y}H${x-4}" stroke="var(--line)" fill="none"/>`:(()=>{const a=X[u.dep]+u.w+6,b=x-5,m=Math.max(a,b-34);return `<path d="M${a} ${u.y}H${m}C${m+17} ${u.y} ${b-17} ${n.y} ${b} ${n.y}" stroke="${st?'var(--g)':'var(--line)'}" stroke-width="${sw}" fill="none"/>`})()}
- });
+  const u=n.up;if(u.dep>=0)links.push(()=>{const st=on&&pa.has(u.k),sw=st?3:narrow?1:Math.max(1,Math.min(14,n.c/11));
+   ln+=narrow?`<path d="M${xs(u)+4} ${u.y+11}V${n.y}H${x-4}" stroke="var(--line)" fill="none"/>`:(()=>{const a=X[u.dep]+u.w+6,b=x-5,m=Math.max(a,b-34);return `<path d="M${a} ${u.y}H${m}C${m+17} ${u.y} ${b-17} ${n.y} ${b} ${n.y}" stroke="${st?'var(--g)':'var(--line)'}" stroke-width="${sw}" fill="none"/>`})()})
+ });links.forEach(f=>f());
  if(!narrow)LN.slice(0,deep+1).forEach((t,i)=>h+=`<text class="hd" x="${X[i]}" y="12">${t}</text>`);
  const S=$('tree');S.setAttribute('width',W);S.setAttribute('height',y+6);S.innerHTML=rows.length?ln+h:'<text x="8" y="24">No signal matches these filters.</text>';
  document.querySelectorAll('#lv button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==lev))}
@@ -240,12 +248,13 @@ function signal(d){const mx=Math.max(4,...(d.t||[]).map(v=>Math.abs(v??0)))*1.05
  const nb=DATA.filter(x=>x!=d&&x.p.join()==d.p.join());$('nh').textContent=nb.length?'Also in '+(d.p[3]||d.p[2]):'No other signal shares this branch';$('nb').innerHTML=nb.map(x=>`<li><a href="#${x.i}">${E(x.n)}</a></li>`).join('')}
 
 /* routes */
-function go(first){const h=location.hash.slice(1)||'home',t=themes.find(x=>slug(x)==h);let v=by[h]?'signal':t?'signals':['taxonomy','signals','method'].includes(h)?h:'home';
+function go(first){const h=location.hash.slice(1)||'factors',t=themes.find(x=>slug(x)==h);let v=by[h]?'signal':t?'signals':['about','blogs','taxonomy','signals','method'].includes(h)?h:'factors',top=v=='about'||v=='blogs';
  if(by[h]){signal(by[h]);sel=ix['/'+by[h].p.filter(Boolean).join('/')+'/'+h]}if(t){$('rs').onclick();$('th').value=t;table()}
  document.querySelectorAll('[data-v]').forEach(e=>e.hidden=e.dataset.v!=v);
- document.querySelectorAll('nav span a').forEach(a=>a.getAttribute('href')=='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- const nm={home:'',taxonomy:'Taxonomy',signals:t||'All signals',method:'Method',signal:by[h]?.n}[v];document.title=nm?nm+' | Open Wealth':'Open Wealth signal taxonomy';
- if(first!==true){scrollTo(0,0);$('main').focus({preventScroll:true})}if(v=='home')radial();if(v=='taxonomy')draw()}
+ $('n2').hidden=top;const cur=(id,x)=>document.querySelectorAll(id+' span a, '+id+'>a').forEach(a=>a.getAttribute('href')=='#'+x?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ cur('nav:not(#n2)',top?v:'factors');cur('#n2',v=='signal'?'signals':v);
+ const nm={factors:'',about:'About me',blogs:'Blogs',taxonomy:'Taxonomy',signals:t||'All signals',method:'Method',signal:by[h]?.n}[v];document.title=nm?nm+' | Open Wealth':'Open Wealth signal taxonomy';
+ if(first!==true){scrollTo(0,0);$('main').focus({preventScroll:true})}if(v=='factors')radial();if(v=='taxonomy')draw()}
 addEventListener('hashchange',go);table();go(true);
 let w0=innerWidth;addEventListener('resize',()=>{if(innerWidth!=w0){w0=innerWidth;radial();draw()}});document.fonts?.ready.then(()=>{radial();draw()});
 }</script></body></html>
