@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quality: 148 stock signals with formulas | Open Wealth</title>
+<meta name="description" content="148 quality signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
+<link rel="canonical" href="https://open-wealth.ch/factors/quality.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Quality: 148 stock signals with formulas"><meta property="og:description" content="148 quality signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/quality.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Quality signals", "url": "https://open-wealth.ch/factors/quality.html", "isPartOf": {"@type": "WebSite", "name": "Open Wealth", "url": "https://open-wealth.ch/"}}</script>
+<style>
+@font-face{font-family:Inter;src:url(../fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a17);--ink:light-dark(#10231f,#edf4ee);--mut:light-dark(#50635e,#a3b5af);--line:light-dark(#c9d3d0,#35504a);--soft:light-dark(#eef3f0,#132722);--g:light-dark(#00463c,#8fd0b8);--hl:light-dark(#dff0b8,#2f5a3f);--deep:#00463c;--lime:#e6f5c8;--co:#ff6f59;
+--e5:light-dark(#00463c,#d5f2a6);--e4:light-dark(#2f7d6b,#94c98a);--e3:light-dark(#6fae9c,#5f9c78);--e2:light-dark(#a9d0c3,#41705d);--e1:light-dark(#d3e6df,#2f5147);--e0:light-dark(#e4e4e1,#223430)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}.band>*,nav>div,footer>div{max-width:1240px;margin-inline:auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px;line-height:1.25;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}a{color:var(--g)}.nt{color:var(--mut);font-size:14px}
+:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+nav{background:var(--deep);color:#fff;padding:0 max(5vw,16px)}nav>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px}
+nav a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}nav b{font:700 19px "Inter Tight",Inter,sans-serif}
+nav span{display:flex;gap:clamp(14px,2.4vw,28px)}nav span a{font-size:15px;border-bottom:3px solid transparent;border-top:3px solid transparent}nav span a[aria-current]{border-bottom-color:var(--co)}
+.empty{min-height:62vh}.post{padding:22px 0;border-top:1px solid var(--line);max-width:760px}.post p{margin-bottom:6px}.post h2 a{color:inherit;text-decoration:none}.post h2 a:hover{text-decoration:underline}#n2{background:#00352d}#n2 a{min-height:44px}#n2 span{justify-content:flex-start}
+.hero{background:var(--deep);color:#fff;padding-block:clamp(16px,2vw,28px) clamp(28px,3vw,44px)}
+.hero>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 32px;align-items:center}
+.hero p{font-size:18px;color:#dcebe3}.hero .nt{color:#b9d2c7;font-size:14px;margin:14px 0 0}
+.bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.bt a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;text-decoration:none;font-weight:600;background:var(--lime);color:#00332b}.bt a+a{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--co);margin-right:7px}
+#rad{display:block;width:100%}#rad text{font-size:13px;font-weight:600;fill:#fff;dominant-baseline:central}#rad a{cursor:pointer}#rad a:hover text{text-decoration:underline}
+.soft{background:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:36px 64px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:0 0 16px}.lg i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px}
+.row{display:grid;grid-template-columns:172px minmax(0,1fr);gap:14px;align-items:center;padding:4px 0;color:inherit;text-decoration:none;font-size:15px;line-height:1.25}
+.row:hover span:first-child{text-decoration:underline}.row .sb{display:flex;align-items:center;gap:2px;height:22px}.sb i{height:100%;display:block}.sb em{white-space:nowrap;font-style:normal;font-size:14px;color:var(--mut);padding-left:8px;font-variant-numeric:tabular-nums}
+.cb{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:2px 12px;font-size:15px;margin:0 0 12px}.cb i{height:14px;background:var(--g);align-self:center}.cb span{grid-column:1/-1}.cb b{font-variant-numeric:tabular-nums}
+ol.st{list-style:none;margin:0;padding:0}ol.st li{padding:10px 0 10px 18px;border-left:3px solid var(--g);margin-left:calc(var(--k)*22px)}ol.st small{display:block;color:var(--mut);font-size:14px}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 36px}.gr p{font-size:15px;margin-bottom:8px}.gr b{font:700 34px/1 "Inter Tight",Inter,sans-serif;display:block;margin-bottom:8px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end;margin:18px auto 16px}.ctl label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+button,select,input{font:inherit;min-height:44px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 12px}select{max-width:100%}button{cursor:pointer}
+.s input{width:min(300px,86vw)}.seg{display:flex;flex-wrap:wrap}.seg button{border-radius:0;margin-left:-1px;font-size:15px}.seg button[aria-pressed=true]{background:var(--deep);color:#fff}
+.scroll{overflow-x:auto}#tree{display:block}#tree text{font-size:14px;fill:var(--ink);dominant-baseline:central}#tree .n{cursor:pointer;outline:none}#tree .n:focus-visible rect{stroke:var(--co);stroke-width:2}
+#tree .c,#tree .hd{fill:var(--mut);font-size:13px}#tree .d0,#tree .d1{font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35}th{text-align:left;font-weight:600;color:var(--mut);font-size:14px;border-bottom:2px solid var(--ink);padding:8px 14px 8px 0;vertical-align:bottom}td{border-bottom:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}
+td a{font-weight:600;text-decoration:none}td a:hover{text-decoration:underline}td small{display:block;color:var(--mut);font-size:14px}
+.pill{display:inline-block;min-width:92px;padding:2px 9px;border-radius:4px;font-size:14px;text-align:center}
+.e5{background:var(--e5);color:var(--bg)}.e4{background:var(--e4);color:light-dark(#fff,#0c1a17)}.e3{background:var(--e3);color:light-dark(#06251f,#0c1a17)}.e2{background:var(--e2);color:light-dark(#06251f,#fff)}.e1{background:var(--e1)}.e0{background:var(--e0)}
+.cr{font-size:15px;color:var(--mut);margin-bottom:14px}.fx{background:var(--soft);padding:16px 18px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;margin:0 0 14px}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:9px 18px;font-size:15px}dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
+.tv{display:grid;grid-template-columns:138px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:15px;margin:8px 0}.tv div{position:relative;height:18px;background:var(--soft)}.tv i{position:absolute;height:100%;background:var(--g)}.tv u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--co)}.tv b{text-align:right;font-variant-numeric:tabular-nums}
+.nb{columns:2 260px;column-gap:48px;padding:0;margin:0 auto;list-style:none}.nb li{break-inside:avoid;padding:5px 0}
+.mt>*{max-width:820px}.mt h2{margin-top:44px;font-size:26px}.mt li{margin-bottom:6px}
+footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size:14px}footer a{color:#fff}footer p{max-width:80ch}.tl a{display:inline-block;padding:4px 0;margin-right:10px}
+@media(max-width:570px){.wd{display:none}}
+@media(max-width:900px){.hero>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ctl .s,.ctl label:has(.seg){grid-column:1/-1}.ctl select,.s input{width:100%}.row{grid-template-columns:124px minmax(0,1fr);gap:10px;font-size:14px}nav>div{padding-top:4px}nav span{width:100%;justify-content:space-between}#n2 span{justify-content:space-between}#n2>div{padding-top:0}
+.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:112px minmax(0,1fr)}.stack td::before{content:attr(data-l);color:var(--mut)}.stack td:first-child{display:block;font-size:16px}.stack td:first-child::before{content:none}.pill{place-self:start}
+.seg{width:100%}.seg button{flex:1;padding:0 5px;font-size:14px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}.tv{grid-template-columns:112px minmax(0,1fr) 36px}}
+
+.wide h2{margin:44px 0 8px;font-size:26px}.wide h3{margin:26px 0 4px}.wide td:first-child{width:34%}.wide code{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}.th a{margin-right:14px;display:inline-block;padding:4px 0}
+@media(max-width:600px){.wide td:first-child{width:auto}}
+</style></head><body>
+<nav aria-label="Main"><div><a href="../#factors"><b>Open Wealth</b></a><span><a href="../#about">About me</a><a href="../#factors" aria-current="page">Factors</a><a href="../#blogs">Blogs</a></span></div></nav>
+<main class="band"><div class="wide">
+<p class="cr"><a href="../#factors">Factors</a> › Fundamentals</p>
+<h1>Quality signals</h1>
+<p>148 quality signals from academic research and practice, sorted into Earnings quality, Balance-sheet strength, Stability, Distress and Composite quality. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
+<p><a href="../#theme-quality">Search and filter these signals</a></p>
+<h2>Earnings quality</h2>
+<h3>Accruals</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D162">Operating accruals</a><small>(Change in non-cash working capital - depreciation) / assets</small></td><td data-l="Formula"><code>[Δ1(CA - CHE) - Δ1(CL - DLC - TXP) - DP] / avg(AT, AT[-1y]). Cash-flow version: (NI - CFO) / AT</code></td><td data-l="Reference">Sloan (1996)</td></tr>
+<tr><td><a href="../#D163">Percent operating accruals</a><small>(Net income - CFO) / absolute net income</small></td><td data-l="Formula"><code>(NI - CFO) / |NI|</code></td><td data-l="Reference">Hafzalla, Lundholm, Van Winkle (2011)</td></tr>
+<tr><td><a href="../#D164">Total accruals</a><small>Change in net operating and financial assets / assets</small></td><td data-l="Formula"><code>[(NI - CFO) + Δ1(FINA - DEBT - PSTK)] / AT</code></td><td data-l="Reference">Richardson, Sloan, Soliman, Tuna (2005)</td></tr>
+<tr><td><a href="../#D165">Percent total accruals</a><small>Total accruals / absolute net income</small></td><td data-l="Formula"><code>[(NI - CFO) + Δ1(FINA - DEBT - PSTK)] / |NI|</code></td><td data-l="Reference">Hafzalla, Lundholm, Van Winkle (2011)</td></tr>
+<tr><td><a href="../#D166">Abnormal accruals</a><small>Residual from an industry-year modified Jones model</small></td><td data-l="Formula"><code>Residual of (NI - CFO)/AT[-1y] regressed on 1/AT[-1y], (Δ1(SALE) - Δ1(REC))/AT[-1y] and PPEGT/AT[-1y], by industry-year</code></td><td data-l="Reference">Xie (2001)</td></tr>
+<tr><td><a href="../#D167">Percent abnormal accruals</a><small>Abnormal accruals / absolute net income</small></td><td data-l="Formula"><code>AT[-1y] * Abnormal accruals / |NI|</code></td><td data-l="Reference">Hafzalla, Lundholm, Van Winkle (2011)</td></tr>
+<tr><td><a href="../#D168">Absolute accruals</a><small>Absolute value of accruals / assets</small></td><td data-l="Formula"><code>| (NI - CFO) / AT |</code></td><td data-l="Reference">Bandyopadhyay, Huang, Wirjanto (2010)</td></tr>
+<tr><td><a href="../#D169">Accrual volatility</a><small>Standard deviation of accruals / sales over 16 quarters</small></td><td data-l="Formula"><code>std((NIQ - CFOQ)/SALEQ, 16q)</code></td><td data-l="Reference">Bandyopadhyay, Huang, Wirjanto (2010)</td></tr>
+<tr><td><a href="../#D170">Accrual quality (Dechow-Dichev)</a><small>Volatility of residuals from mapping accruals to past, current and future CFO</small></td><td data-l="Formula"><code>std(residual, 5y) of ΔWC regressed on CFO[-1y], CFO, CFO[+1y], Δ1(SALE) and PPEGT (all scaled by average AT) by industry-year, with ΔWC = Δ1(CA - CHE) - Δ1(CL - DLC)</code></td><td data-l="Reference">Dechow and Dichev (2002); Francis, LaFond, Olsson, Schipper (2005)</td></tr>
+<tr><td><a href="../#D241">Discretionary loan loss provisions</a><small>Residual of provisions on loan quality variables</small></td><td data-l="Formula"><code>Residual of LLP/LOANS[-1y] regressed on Δ(NPL)/LOANS[-1y], Δ(LOANS)/LOANS[-1y], LLR[-1y]/LOANS[-1y] and NCO/LOANS[-1y], by year</code></td><td data-l="Reference">Beatty and Liao (2014)</td></tr>
+</tbody></table>
+<h3>Cash backing of earnings</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D156">FCF to net income</a><small>Free cash flow / net income</small></td><td data-l="Formula"><code>FCF / NI</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D157">CFO to net income</a><small>Cash flow from operations / net income</small></td><td data-l="Formula"><code>CFO / NI</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D158">Cash earnings to earnings</a><small>(Net income + depreciation) / net income</small></td><td data-l="Formula"><code>(NI + DP) / NI</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D159">FCF to CFO</a><small>Free cash flow / cash flow from operations</small></td><td data-l="Formula"><code>FCF / CFO</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Net operating asset build-up</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D171">Net operating assets</a><small>(Operating assets - operating liabilities) / lagged assets</small></td><td data-l="Formula"><code>[(AT - CHE) - (LT - DEBT)] / AT[-1y]</code></td><td data-l="Reference">Hirshleifer, Hou, Teoh, Zhang (2004)</td></tr>
+<tr><td><a href="../#D172">Change in net working capital</a><small>Change in non-cash working capital / assets</small></td><td data-l="Formula"><code>Δ1[(CA - CHE) - (CL - DLC)] / AT</code></td><td data-l="Reference">Richardson et al. (2005); Soliman (2008)</td></tr>
+<tr><td><a href="../#D173">Change in receivables</a><small>Change in receivables / assets, 1 or 3 years</small></td><td data-l="Formula"><code>Δ1(REC) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D174">Change in payables</a><small>Change in accounts payable / assets, 1 or 3 years</small></td><td data-l="Formula"><code>Δ1(AP) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D175">Change in tax payable</a><small>Change in income tax payable / assets, 1 or 3 years</small></td><td data-l="Formula"><code>Δ1(TXP) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D176">Change in deferred taxes</a><small>Change in deferred taxes and tax credits / assets, 1 or 3 years</small></td><td data-l="Formula"><code>Δ1(TXDITC) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D177">Change in net financial assets</a><small>Change in financial assets minus financial liabilities / assets</small></td><td data-l="Formula"><code>Δ1(FINA - DEBT - PSTK) / AT</code></td><td data-l="Reference">Richardson et al. (2005)</td></tr>
+<tr><td><a href="../#D178">Change in cash</a><small>Change in cash and short-term investments / assets, 1 or 3 years</small></td><td data-l="Formula"><code>Δ1(CHE) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Working-capital intensity</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D209">Days inventory outstanding</a><small>Average inventory / COGS x 365</small></td><td data-l="Formula"><code>avg(INV, INV[-1y]) / COGS * 365</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D210">Days sales outstanding</a><small>Average receivables / sales x 365</small></td><td data-l="Formula"><code>avg(REC, REC[-1y]) / SALE * 365</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D211">Days payables outstanding</a><small>Average payables / purchases or COGS x 365</small></td><td data-l="Formula"><code>avg(AP, AP[-1y]) / COGS * 365</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D212">Cash conversion cycle</a><small>Days inventory + days sales - days payables</small></td><td data-l="Formula"><code>[avg(INV, INV[-1y])/COGS + avg(REC, REC[-1y])/SALE - avg(AP, AP[-1y])/COGS] * 365</code></td><td data-l="Reference">Wang (2019)</td></tr>
+<tr><td><a href="../#D213">Inventory share of current assets</a><small>Inventory / current assets</small></td><td data-l="Formula"><code>INV / CA</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D214">Receivables share of current assets</a><small>Receivables / current assets</small></td><td data-l="Formula"><code>REC / CA</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Persistence and one-off items</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D179">Real dirty surplus</a><small>Change in book equity not explained by earnings, dividends or share issues</small></td><td data-l="Formula"><code>[Δ1(BE) - DSURP - (NIX - DIV_PREF) + DIV - ISSUE + BUYB] / avg(AT, AT[-1y])</code></td><td data-l="Reference">Landsman, Miller, Peasnell, Yeh (2011)</td></tr>
+<tr><td><a href="../#D180">Excluded expenses</a><small>Street earnings minus GAAP earnings</small></td><td data-l="Formula"><code>EPS_STREET - EPSQ</code></td><td data-l="Reference">Doyle, Lundholm, Soliman (2003)</td></tr>
+<tr><td><a href="../#D181">Special items</a><small>Special items / assets</small></td><td data-l="Formula"><code>SPI / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D182">Extraordinary items</a><small>Extraordinary items and discontinued operations / assets</small></td><td data-l="Formula"><code>XIDO / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D183">Non-recurring items</a><small>(Special + extraordinary items) / assets</small></td><td data-l="Formula"><code>(SPI + XIDO) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D185">Earnings persistence</a><small>AR(1) coefficient of annual earnings / assets</small></td><td data-l="Formula"><code>b from NI/AT = a + b*(NI/AT)[-1y] + e, last 5 to 10 years</code></td><td data-l="Reference">Francis, LaFond, Olsson, Schipper (2004)</td></tr>
+<tr><td><a href="../#D188">Earnings timeliness</a><small>R-squared of earnings on returns</small></td><td data-l="Formula"><code>R2 of NI/ME[-1y] = a + b*R15 + c*I(R15 &lt; 0) + d*R15*I(R15 &lt; 0) + e, 10 years; R15 = 15-month TRI return ending 3 months after fiscal year-end</code></td><td data-l="Reference">Francis, LaFond, Olsson, Schipper (2004)</td></tr>
+<tr><td><a href="../#D190">Value relevance of earnings</a><small>R-squared of returns on earnings level and change</small></td><td data-l="Formula"><code>R2 of R15 = a + b*NI/ME[-1y] + c*Δ1(NI)/ME[-1y] + e, 10 years; R15 = 15-month TRI return ending 3 months after fiscal year-end</code></td><td data-l="Reference">Francis, LaFond, Olsson, Schipper (2004)</td></tr>
+</tbody></table>
+<h3>Tax and accounting estimates</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D154">Effective tax rate</a><small>Tax expense / pretax income</small></td><td data-l="Formula"><code>TAX / PI</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D155">Change in effective tax rate</a><small>Tax change relative to 3-year average, times earnings change</small></td><td data-l="Formula"><code>[TAX/(PI + AMORT) - avg(TAX/(PI + AMORT), 3 prior years)] * (EPS - EPS[-1y]) / PRC</code></td><td data-l="Reference">Abarbanell and Bushee (1998)</td></tr>
+<tr><td><a href="../#D184">Taxable to book income</a><small>Estimated taxable income / book income</small></td><td data-l="Formula"><code>[(TAX_FED + TAX_FOR) / TAXRATE] / NI. JKP version: PI / NIX</code></td><td data-l="Reference">Lev and Nissim (2004)</td></tr>
+<tr><td><a href="../#D189">Earnings conservatism</a><small>Relative sensitivity of earnings to negative versus positive returns</small></td><td data-l="Formula"><code>(b + d) / b from NI/ME[-1y] = a + b*R15 + c*I(R15 &lt; 0) + d*R15*I(R15 &lt; 0) + e, 10 years; R15 = 15-month TRI return ending 3 months after fiscal year-end</code></td><td data-l="Reference">Francis, LaFond, Olsson, Schipper (2004)</td></tr>
+<tr><td><a href="../#D205">Goodwill to assets</a><small>Goodwill (or goodwill and intangibles) / total assets</small></td><td data-l="Formula"><code>GDWL / AT</code></td><td data-l="Reference">Gu and Lev (2011)</td></tr>
+<tr><td><a href="../#D206">Depreciation to PP&amp;E</a><small>Depreciation / PP&amp;E</small></td><td data-l="Formula"><code>DP / PPENT</code></td><td data-l="Reference">Holthausen and Larcker (1992)</td></tr>
+<tr><td><a href="../#D207">Change in depreciation rate</a><small>Percent change in depreciation / PP&amp;E</small></td><td data-l="Formula"><code>(DP/PPENT) / (DP/PPENT)[-1y] - 1</code></td><td data-l="Reference">Holthausen and Larcker (1992)</td></tr>
+<tr><td><a href="../#D208">Conservatism reserve (Q-score)</a><small>Change in LIFO, R&amp;D and advertising reserves relative to NOA</small></td><td data-l="Formula"><code>0.5*Δ1(RESV) + 0.5*(RESV - ind(RESV)), with RESV = (LIFO + KRD + KAD) / NOA</code></td><td data-l="Reference">Penman and Zhang (2002)</td></tr>
+<tr><td><a href="../#D247">Reserve development</a><small>Change in prior-year loss reserves / equity</small></td><td data-l="Formula"><code>RES_DEV / BE</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Manipulation risk</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D160">Abnormal operating cash flow</a><small>Residual of CFO on sales and sales growth by industry-year</small></td><td data-l="Formula"><code>Residual of CFO/AT[-1y] regressed on 1/AT[-1y], SALE/AT[-1y] and Δ1(SALE)/AT[-1y], by industry-year</code></td><td data-l="Reference">Roychowdhury (2006); Li (2012)</td></tr>
+<tr><td><a href="../#D161">Abnormal production costs</a><small>Residual of production cost on sales and sales changes by industry-year</small></td><td data-l="Formula"><code>Residual of (COGS + Δ1(INV))/AT[-1y] regressed on 1/AT[-1y], SALE/AT[-1y], Δ1(SALE)/AT[-1y] and Δ1(SALE)[-1y]/AT[-1y], by industry-year</code></td><td data-l="Reference">Roychowdhury (2006); Li (2012)</td></tr>
+<tr><td><a href="../#D200">Beneish M-score</a><small>Earnings-manipulation probability from eight accounting indices</small></td><td data-l="Formula"><code>-4.84 + 0.920*DSRI + 0.528*GMI + 0.404*AQI + 0.892*SGI + 0.115*DEPI - 0.172*SGAI + 4.679*(NI - CFO)/AT - 0.327*LVGI. Each index is this year&#x27;s ratio over last year&#x27;s: DSRI from REC/SALE, AQI from 1 - (CA + PPENT)/AT, SGI from SALE, SGAI from SGA/SALE, LVGI from (CL + DLTT)/AT; GMI from GP/SALE and DEPI from DP/(DP + PPENT) are last year&#x27;s over this year&#x27;s</code></td><td data-l="Reference">Beneish (1999); Beneish, Lee, Nichols (2013)</td></tr>
+<tr><td><a href="../#D201">Dechow misstatement F-score</a><small>Logit probability of a material misstatement</small></td><td data-l="Formula"><code>1/(1 + exp(-p)) / 0.0037, with p = -7.893 + 0.790*Δ1(NOA + FINA - DEBT - PSTK)/avg AT + 2.518*Δ1(REC)/avg AT + 1.191*Δ1(INV)/avg AT + 1.979*(AT - PPENT - CHE)/AT + 0.171*[(SALE - Δ1(REC)) growth] - 0.932*Δ1(NI/avg AT) + 1.029*I(ISSUE + LTDI &gt; 0)</code></td><td data-l="Reference">Dechow, Ge, Larson, Sloan (2011)</td></tr>
+<tr><td><a href="../#D202">Overvaluation (OVR) score</a><small>Points for low CFO/A, high M-score, high growth, acquisition, equity issuance</small></td><td data-l="Formula"><code>I(low CFO/AT) + I(high Beneish M-score) + I(high SALE/SALE[-1y] - 1) + I(ACQ &gt; 0) + I(high (ISSUE + LTDI - BUYB)/AT)</code></td><td data-l="Reference">Beneish and Nichols (2023)</td></tr>
+<tr><td><a href="../#D203">Benford&#x27;s law deviation</a><small>Deviation of leading digits in statements from Benford&#x27;s distribution</small></td><td data-l="Formula"><code>sum over d = 1 to 9 of |SHARE_d - log10(1 + 1/d)| / 9, with SHARE_d = share of reported numbers in FIN_NUM starting with digit d</code></td><td data-l="Reference">Amiram, Bozanic, Rouen (2015)</td></tr>
+<tr><td><a href="../#D221">R&amp;D minus earnings growth (reporting bias)</a><small>R&amp;D growth relative to earnings growth</small></td><td data-l="Formula"><code>(RD / RD[-1y] - 1) - (NI / NI[-1y] - 1)</code></td><td data-l="Reference">Lev, Sarath, Sougiannis (2005)</td></tr>
+</tbody></table>
+<h3>Disclosure and audit</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D204">Auditor or restatement flag</a><small>Restatement, auditor change or material weakness</small></td><td data-l="Formula"><code>I(RESTATE or AUD_CHG or MAT_WEAK in the last year)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D223">Filing readability</a><small>Fog index or file size of 10-K</small></td><td data-l="Formula"><code>0.4 * (words per sentence + 100 * share of complex words) in FILING. File size version: log(bytes of FILING)</code></td><td data-l="Reference">Li (2008); Loughran and McDonald (2014)</td></tr>
+<tr><td><a href="../#D224">Voluntary disclosure level</a><small>Disclosure index of annual reports</small></td><td data-l="Formula"><code>share of disclosure checklist items present in DISC_ITEMS</code></td><td data-l="Reference">Botosan (1997)</td></tr>
+</tbody></table>
+<h2>Balance-sheet strength</h2>
+<h3>Leverage and solvency</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D105">Net debt to total assets</a><small>Net debt / total assets</small></td><td data-l="Formula"><code>(DEBT - CHE) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D106">Debt to assets</a><small>Total debt / total assets</small></td><td data-l="Formula"><code>DEBT / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D107">Debt to equity</a><small>Total debt / book equity</small></td><td data-l="Formula"><code>DEBT / BE</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D108">Long-term debt to equity</a><small>Long-term debt / book equity</small></td><td data-l="Formula"><code>DLTT / BE</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D109">Book leverage</a><small>Total assets / book equity</small></td><td data-l="Formula"><code>AT / BE</code></td><td data-l="Reference">Fama and French (1992)</td></tr>
+<tr><td><a href="../#D110">Net debt to price</a><small>Net debt / market equity</small></td><td data-l="Formula"><code>(DEBT - CHE) / ME</code></td><td data-l="Reference">Penman, Richardson and Tuna (2007)</td></tr>
+<tr><td><a href="../#D111">Debt to enterprise value</a><small>Total debt / market enterprise value</small></td><td data-l="Formula"><code>DEBT / EV</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D112">Debt to book enterprise value</a><small>Total debt / book enterprise value</small></td><td data-l="Formula"><code>DEBT / BEV</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D113">Equity to book enterprise value</a><small>Common equity / book enterprise value</small></td><td data-l="Formula"><code>BE / BEV</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D114">Cash to book enterprise value</a><small>Cash and short-term investments / book enterprise value</small></td><td data-l="Formula"><code>CHE / BEV</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D130">Liabilities to tangible assets</a><small>Total liabilities / net PP&amp;E</small></td><td data-l="Formula"><code>LT / PPENT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D135">Retained earnings to assets</a><small>Retained earnings / total assets</small></td><td data-l="Formula"><code>RE / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D141">Pension funding status</a><small>(Pension assets - obligations) / market equity or assets</small></td><td data-l="Formula"><code>(PENS_A - PENS_L) / ME</code></td><td data-l="Reference">Franzoni and Marin (2006)</td></tr>
+</tbody></table>
+<h3>Debt service</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D115">Net debt to EBITDA</a><small>Net debt / EBITDA</small></td><td data-l="Formula"><code>(DEBT - CHE) / EBITDA</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D116">EBITDA to debt</a><small>EBITDA / total debt</small></td><td data-l="Formula"><code>EBITDA / DEBT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D117">CFO to debt</a><small>Cash flow from operations / total debt</small></td><td data-l="Formula"><code>CFO / DEBT</code></td><td data-l="Reference">Ou and Penman (1989)</td></tr>
+<tr><td><a href="../#D118">FCF to debt</a><small>Free cash flow / total debt</small></td><td data-l="Formula"><code>FCF / DEBT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D119">Interest coverage ratio</a><small>EBIT / interest expense</small></td><td data-l="Formula"><code>EBIT / INT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D120">Cost of debt</a><small>Interest expense / total or long-term debt</small></td><td data-l="Formula"><code>INT / DEBT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D127">CFO to current liabilities</a><small>Cash flow from operations / current liabilities</small></td><td data-l="Formula"><code>CFO / CL</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D128">EBITDA to current liabilities</a><small>EBITDA / current liabilities</small></td><td data-l="Formula"><code>EBITDA / CL</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D226">Interest coverage of revenue</a><small>Gross operating revenue or recurring EBIT / interest expense</small></td><td data-l="Formula"><code>(NII + INT + NONINT_INC) / INT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Debt structure</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D104">Convertible debt indicator</a><small>1 if convertible debt is outstanding</small></td><td data-l="Formula"><code>I(CONV &gt; 0)</code></td><td data-l="Reference">Valta (2016)</td></tr>
+<tr><td><a href="../#D131">Short-term debt share</a><small>Short-term debt / total debt</small></td><td data-l="Formula"><code>DLC / DEBT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D132">Long-term debt share</a><small>Long-term debt / total debt</small></td><td data-l="Formula"><code>DLTT / DEBT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D133">Current liability share</a><small>Current liabilities / total liabilities</small></td><td data-l="Formula"><code>CL / LT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D134">Secured debt ratio</a><small>Secured debt / total debt</small></td><td data-l="Formula"><code>SECDEBT / DEBT</code></td><td data-l="Reference">Valta (2016)</td></tr>
+</tbody></table>
+<h3>Liquidity and asset structure</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D121">Current ratio</a><small>Current assets / current liabilities</small></td><td data-l="Formula"><code>CA / CL</code></td><td data-l="Reference">Ou and Penman (1989)</td></tr>
+<tr><td><a href="../#D122">Change in current ratio</a><small>Percent change in current ratio</small></td><td data-l="Formula"><code>(CA/CL) / (CA/CL)[-1y] - 1</code></td><td data-l="Reference">Ou and Penman (1989)</td></tr>
+<tr><td><a href="../#D123">Quick ratio</a><small>(Current assets - inventory) / current liabilities</small></td><td data-l="Formula"><code>(CA - INV) / CL</code></td><td data-l="Reference">Ou and Penman (1989)</td></tr>
+<tr><td><a href="../#D124">Change in quick ratio</a><small>Percent change in quick ratio</small></td><td data-l="Formula"><code>((CA - INV)/CL) / ((CA - INV)/CL)[-1y] - 1</code></td><td data-l="Reference">Ou and Penman (1989)</td></tr>
+<tr><td><a href="../#D125">Cash ratio</a><small>Cash / current liabilities</small></td><td data-l="Formula"><code>CHE / CL</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D126">Cash to liabilities</a><small>Cash / total liabilities</small></td><td data-l="Formula"><code>CHE / LT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D129">Working capital to assets</a><small>(Current assets - current liabilities) / total assets</small></td><td data-l="Formula"><code>(CA - CL) / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D136">Cash holdings</a><small>Cash and short-term investments / total assets</small></td><td data-l="Formula"><code>CHE / AT</code></td><td data-l="Reference">Palazzo (2012)</td></tr>
+<tr><td><a href="../#D137">Liquidity of book assets</a><small>Liquidity-weighted assets / lagged total assets</small></td><td data-l="Formula"><code>[CHE + 0.75*(CA - CHE) + 0.5*(AT - CA - INTAN)] / AT[-1y]</code></td><td data-l="Reference">Ortiz-Molina and Phillips (2014)</td></tr>
+<tr><td><a href="../#D138">Liquidity of market assets</a><small>Liquidity-weighted assets / lagged market value of assets</small></td><td data-l="Formula"><code>[CHE + 0.75*(CA - CHE) + 0.5*(AT - CA - INTAN)] / (AT + ME - BE)[-1y]</code></td><td data-l="Reference">Ortiz-Molina and Phillips (2014)</td></tr>
+<tr><td><a href="../#D139">Asset tangibility</a><small>(Cash + 0.715 receivables + 0.547 inventory + 0.535 PP&amp;E) / assets</small></td><td data-l="Formula"><code>(CHE + 0.715*REC + 0.547*INV + 0.535*PPENT) / AT</code></td><td data-l="Reference">Hahn and Lee (2009)</td></tr>
+<tr><td><a href="../#D140">Real estate holdings</a><small>Industry-adjusted real estate / PP&amp;E</small></td><td data-l="Formula"><code>(REAL_EST / PPEGT) - ind(REAL_EST / PPEGT)</code></td><td data-l="Reference">Tuzel (2010)</td></tr>
+</tbody></table>
+<h3>Bank and insurer capital</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D227">Tangible equity to tangible assets</a><small>Tangible equity / tangible assets</small></td><td data-l="Formula"><code>TCE / (AT - GDWL - INTAN_X)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D228">Tier 1 capital adequacy ratio</a><small>Tier 1 capital / risk-weighted assets</small></td><td data-l="Formula"><code>TIER1 / RWA</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D229">Growth in CET1 ratio</a><small>Volatility-adjusted growth in the CET1 ratio</small></td><td data-l="Formula"><code>avg(Δ1(CET1/RWA), 5y) / std(Δ1(CET1/RWA), 5y)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D230">Tier 1 leverage ratio</a><small>Tier 1 capital / tangible or total assets</small></td><td data-l="Formula"><code>TIER1 / (AT - GDWL - INTAN_X)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D231">Tangible equity to net loans</a><small>Tangible equity / net loans</small></td><td data-l="Formula"><code>TCE / (LOANS - LLR)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D232">Total liabilities to tangible equity</a><small>Total liabilities / tangible equity</small></td><td data-l="Formula"><code>LT / TCE</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D233">Financial leverage</a><small>Total assets / total common equity</small></td><td data-l="Formula"><code>AT / BE</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D244">Risk-weighted asset density</a><small>Risk-weighted assets / total assets</small></td><td data-l="Formula"><code>RWA / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D246">Solvency ratio</a><small>Own funds / solvency capital requirement</small></td><td data-l="Formula"><code>OWN_FUNDS / SCR</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Loan quality</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D234">Texas ratio</a><small>Non-performing assets / (tangible equity + loan loss reserves)</small></td><td data-l="Formula"><code>NPA / (TCE + LLR)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D235">Non-performing loan ratio</a><small>Non-performing loans / total loans or assets</small></td><td data-l="Formula"><code>NPL / LOANS</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D236">Loans past due</a><small>Change in loans 30+ days past due / total loans</small></td><td data-l="Formula"><code>Δ1(PASTDUE / LOANS)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D237">Net charge-off ratio</a><small>Net charge-offs / average loans</small></td><td data-l="Formula"><code>NCO / avg(LOANS, LOANS[-1y])</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D238">Loan loss provision ratio</a><small>Loan loss provisions / assets or risk-weighted assets</small></td><td data-l="Formula"><code>LLP / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D239">Reserve coverage</a><small>Loan loss reserves / non-performing loans</small></td><td data-l="Formula"><code>LLR / NPL</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D240">Reserves to assets</a><small>Loan loss reserves / assets or risk-weighted assets</small></td><td data-l="Formula"><code>LLR / AT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D249">Loan to value</a><small>Debt / property value</small></td><td data-l="Formula"><code>DEBT / PROP_VAL</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Bank funding</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D242">Loan to deposit ratio</a><small>Net loans / deposits</small></td><td data-l="Formula"><code>(LOANS - LLR) / DEPOSITS</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D243">Core deposit share</a><small>Demand, savings or non-interest-bearing deposits / total deposits</small></td><td data-l="Formula"><code>CORE_DEP / DEPOSITS</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D245">Liquidity coverage</a><small>High-quality liquid assets / stressed outflows</small></td><td data-l="Formula"><code>HQLA / OUTFLOW30</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h2>Stability</h2>
+<h3>Variability of results</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D186">Earnings predictability</a><small>Residual volatility of the AR(1) earnings model</small></td><td data-l="Formula"><code>std(e) from NI/AT = a + b*(NI/AT)[-1y] + e, last 5 to 10 years</code></td><td data-l="Reference">Francis, LaFond, Olsson, Schipper (2004)</td></tr>
+<tr><td><a href="../#D187">Earnings smoothness</a><small>Volatility of earnings / volatility of cash flow</small></td><td data-l="Formula"><code>std(NI/AT[-1y], 5y) / std(CFO/AT[-1y], 5y)</code></td><td data-l="Reference">Francis, LaFond, Olsson, Schipper (2004)</td></tr>
+<tr><td><a href="../#D191">Earnings variability</a><small>Standard deviation of year-on-year EPS growth, 5 years</small></td><td data-l="Formula"><code>std(EPS/EPS[-1y] - 1, 5y)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D192">Return on assets volatility</a><small>Standard deviation of quarterly ROA over 16 quarters</small></td><td data-l="Formula"><code>std(NIQ/ATQ[-1q], 16q)</code></td><td data-l="Reference">Francis, LaFond, Olsson, Schipper (2004)</td></tr>
+<tr><td><a href="../#D193">Return on equity volatility</a><small>Standard deviation of quarterly or annual ROE</small></td><td data-l="Formula"><code>std(NIQ/BEQ, 16q). Annual: std(NI/BE, 5y)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D194">Net margin volatility</a><small>Standard deviation of quarterly net income / sales, 8 quarters</small></td><td data-l="Formula"><code>std(NIQ/SALEQ, 8q)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D195">Cash flow volatility</a><small>Standard deviation of CFO / sales over 16 quarters</small></td><td data-l="Formula"><code>std(CFOQ/SALEQ, 16q)</code></td><td data-l="Reference">Huang (2009)</td></tr>
+<tr><td><a href="../#D196">FCF variability</a><small>Volatility of free cash flow</small></td><td data-l="Formula"><code>std(FCF/AT, 5y)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D197">Sales variability</a><small>Volatility of sales growth</small></td><td data-l="Formula"><code>std(SALE/SALE[-1y] - 1, 5y)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D198">Cash flow to price variability</a><small>Rolling variance of (net income + depreciation) / market equity</small></td><td data-l="Formula"><code>var((NI + DP)/ME, 60m)</code></td><td data-l="Reference">Haugen and Baker (1996)</td></tr>
+<tr><td><a href="../#D199">Analyst forecast error volatility</a><small>Volatility of past earnings surprises</small></td><td data-l="Formula"><code>std((EPS_ACT - EPS_CONS)/PRC, 8q)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h3>Business stability</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D102">Dividend cover</a><small>Earnings or operating cash flow per share / dividends per share</small></td><td data-l="Formula"><code>EPS / DPS</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D103">Dividend stability</a><small>Consistency or volatility of dividends over 5-10 years</small></td><td data-l="Formula"><code>-std(DPS/DPS[-1y] - 1, 5y)</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D222">Operating leverage</a><small>(COGS + SG&amp;A) / total assets</small></td><td data-l="Formula"><code>(COGS + SGA) / AT</code></td><td data-l="Reference">Novy-Marx (2011)</td></tr>
+<tr><td><a href="../#D225">Firm age</a><small>Months since listing</small></td><td data-l="Formula"><code>months since LIST_DATE</code></td><td data-l="Reference">Jiang, Lee, Zhang (2005); Barry and Brown (1984)</td></tr>
+<tr><td><a href="../#D248">Occupancy rate</a><small>Occupied / total space</small></td><td data-l="Formula"><code>SQFT_OCC / SQFT_TOT</code></td><td data-l="Reference">Practitioner usage</td></tr>
+</tbody></table>
+<h2>Distress</h2>
+<h3>Default risk</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D142">Altman Z-score</a><small>1.2 WC/TA + 1.4 RE/TA + 3.3 EBIT/TA + 0.6 ME/TL + Sales/TA</small></td><td data-l="Formula"><code>1.2*(CA - CL)/AT + 1.4*RE/AT + 3.3*EBIT/AT + 0.6*ME/LT + 1.0*SALE/AT</code></td><td data-l="Reference">Altman (1968); Dichev (1998)</td></tr>
+<tr><td><a href="../#D143">Ohlson O-score</a><small>Bankruptcy probability from size, leverage, liquidity, profitability, losses</small></td><td data-l="Formula"><code>-1.32 - 0.407*log(AT/GNPDEF) + 6.03*LT/AT - 1.43*(CA - CL)/AT + 0.076*CL/CA - 1.72*I(LT &gt; AT) - 2.37*NI/AT - 1.83*FFO_C/LT + 0.285*I(NI &lt; 0 and NI[-1y] &lt; 0) - 0.521*(NI - NI[-1y])/(|NI| + |NI[-1y]|)</code></td><td data-l="Reference">Ohlson (1980); Dichev (1998)</td></tr>
+<tr><td><a href="../#D144">Failure probability</a><small>Logit failure probability from profitability, leverage, cash, volatility, price</small></td><td data-l="Formula"><code>-9.16 - 0.058*log(min(PRC, 15)) + 0.075*ME/BEQ - 2.13*CHEQ/(ME + LTQ) - 0.045*log(ME/ME_TOP500) + 1.41*std(RETD, 3m) - 7.13*wavg(log(1 + RET) - log(1 + RM), 12m) + 1.42*LTQ/(ME + LTQ) - 20.26*wavg(NIQ/(ME + LTQ), 4q). The weights in wavg halve every 3 months</code></td><td data-l="Reference">Campbell, Hilscher, Szilagyi (2008)</td></tr>
+<tr><td><a href="../#D145">Distance to default</a><small>Merton-model distance to default</small></td><td data-l="Formula"><code>[log(VA_F/F) + (mu - 0.5*s^2)*T] / (s*sqrt(T)), with F = DLC + 0.5*DLTT, T = 1 year; firm value VA_F and its volatility s are solved from ME, std(RETD, 252d) and RF with the Merton model</code></td><td data-l="Reference">Merton (1974); Vassalou and Xing (2004)</td></tr>
+<tr><td><a href="../#D146">Credit rating</a><small>Long-term issuer rating (higher = safer)</small></td><td data-l="Formula"><code>RATING converted to a number (AAA = highest)</code></td><td data-l="Reference">Avramov, Chordia, Jostova, Philipov (2009)</td></tr>
+<tr><td><a href="../#D147">Credit rating downgrade</a><small>1 if rating was lowered recently</small></td><td data-l="Formula"><code>I(RATING fell by at least one notch in the last 3 months)</code></td><td data-l="Reference">Dichev and Piotroski (2001)</td></tr>
+<tr><td><a href="../#D148">CDS spread</a><small>5-year credit default swap spread</small></td><td data-l="Formula"><code>CDS5</code></td><td data-l="Reference">Friewald, Wagner, Zechner (2014)</td></tr>
+<tr><td><a href="../#D149">CDS term slope</a><small>5-year minus 1-year CDS spread</small></td><td data-l="Formula"><code>CDS5 - CDS1</code></td><td data-l="Reference">Han and Zhou (2011)</td></tr>
+</tbody></table>
+<h3>Financing constraints</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D150">Kaplan-Zingales index</a><small>Constraint index of cash flow, Q, leverage, dividends, cash</small></td><td data-l="Formula"><code>-1.002*(NI + DP)/PPENT[-1y] + 0.283*(AT + ME - BE)/AT + 3.139*DEBT/(DEBT + SEQ) - 39.368*DIV/PPENT[-1y] - 1.315*CHE/PPENT[-1y]</code></td><td data-l="Reference">Lamont, Polk, Saa-Requejo (2001)</td></tr>
+<tr><td><a href="../#D151">Whited-Wu index</a><small>Constraint index of cash flow, dividends, leverage, size, sales growth</small></td><td data-l="Formula"><code>-0.091*(NI + DP)/AT - 0.062*I(DPS &gt; 0) + 0.021*DLTT/AT - 0.044*log(AT) + 0.102*(IND_SALE/IND_SALE[-1y] - 1) - 0.035*(SALE/SALE[-1y] - 1), flows and growth rates in quarterly units</code></td><td data-l="Reference">Whited and Wu (2006)</td></tr>
+<tr><td><a href="../#D152">Size-age constraint index</a><small>Constraint index built from firm size and age</small></td><td data-l="Formula"><code>-0.737*log(AT) + 0.043*log(AT)^2 - 0.040*AGE, with AT in inflation-adjusted USD million and AGE in years</code></td><td data-l="Reference">Hadlock and Pierce (2010)</td></tr>
+</tbody></table>
+<h2>Composite quality</h2>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D153">QMJ safety</a><small>Composite of low beta, low leverage, low bankruptcy risk, low earnings volatility</small></td><td data-l="Formula"><code>z[ z(-Frazzini-Pedersen beta) + z(-Debt to assets) + z(-Ohlson O-score) + z(Altman Z-score) + z(-Return on equity volatility) ]</code></td><td data-l="Reference">Assness, Frazzini and Pedersen (2018)</td></tr>
+<tr><td><a href="../#D215">Piotroski F-score</a><small>Sum of nine profitability, leverage, liquidity and efficiency indicators</small></td><td data-l="Formula"><code>I(NI &gt; 0) + I(CFO &gt; 0) + I(Δ1(NI/AT[-1y]) &gt; 0) + I(CFO &gt; NI) + I(Δ1(DLTT/AT) &lt; 0) + I(Δ1(CA/CL) &gt; 0) + I(ISSUE = 0) + I(Δ1(GP/SALE) &gt; 0) + I(Δ1(SALE/AT[-1y]) &gt; 0)</code></td><td data-l="Reference">Piotroski (2000)</td></tr>
+<tr><td><a href="../#D216">Mohanram G-score</a><small>Eight indicators of profitability, stability and investment within growth stocks</small></td><td data-l="Formula"><code>I(NI/AT &gt; m) + I(CFO/AT &gt; m) + I(CFO &gt; NI) + I(std(NIQ/ATQ, 16q) &lt; m) + I(std(SALEQ growth, 16q) &lt; m) + I(RD/AT &gt; m) + I(CAPX/AT &gt; m) + I(XAD/AT &gt; m), with m = industry median, within low BE/ME stocks</code></td><td data-l="Reference">Mohanram (2005)</td></tr>
+<tr><td><a href="../#D217">Quality minus junk composite</a><small>Average of profitability, growth and safety scores</small></td><td data-l="Formula"><code>avg of QMJ profitability, QMJ growth, QMJ safety</code></td><td data-l="Reference">Asness, Frazzini, Pedersen (2019)</td></tr>
+<tr><td><a href="../#D218">QMJ growth</a><small>Composite of 5-year changes in GP/A, ROE, ROA, CFO/A and gross margin</small></td><td data-l="Formula"><code>z[ z(Δ5(GP/AT)) + z(Δ5(NI/BE)) + z(Δ5(NI/AT)) + z(Δ5(CFO/AT)) + z(Δ5(GP/SALE)) ]</code></td><td data-l="Reference">Asness, Frazzini, Pedersen (2019)</td></tr>
+<tr><td><a href="../#D219">Predicted earnings increase score</a><small>Probability of an earnings increase from financial statement ratios</small></td><td data-l="Formula"><code>Fitted probability from a logit of I(EPS[+1y] &gt; EPS + drift) on financial statement ratios, for example Δ1(CA/CL), Δ1(INV), NI/BE, CFO/DEBT, SALE/AT and Δ1(DPS)</code></td><td data-l="Reference">Ou and Penman (1989); Wahlen and Wieland (2011)</td></tr>
+<tr><td><a href="../#D220">Fundamental strength (many ratios)</a><small>Aggregate of dozens of financial-statement ratios weighted by past return prediction</small></td><td data-l="Formula"><code>sum over ratios of w_i * rank(FIN_RATIO_i), with w_i = past average return spread or regression coefficient of ratio i</code></td><td data-l="Reference">Yan and Zheng (2017); Bartram and Grinblatt (2018)</td></tr>
+</tbody></table>
+<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
+</div></main>
+<footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="../#method">Method and sources</a></p></div></footer>
+</body></html>

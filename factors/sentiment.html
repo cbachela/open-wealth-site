@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sentiment: 50 stock signals with formulas | Open Wealth</title>
+<meta name="description" content="50 sentiment signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
+<link rel="canonical" href="https://open-wealth.ch/factors/sentiment.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Sentiment: 50 stock signals with formulas"><meta property="og:description" content="50 sentiment signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/sentiment.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Sentiment signals", "url": "https://open-wealth.ch/factors/sentiment.html", "isPartOf": {"@type": "WebSite", "name": "Open Wealth", "url": "https://open-wealth.ch/"}}</script>
+<style>
+@font-face{font-family:Inter;src:url(../fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-tight.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a17);--ink:light-dark(#10231f,#edf4ee);--mut:light-dark(#50635e,#a3b5af);--line:light-dark(#c9d3d0,#35504a);--soft:light-dark(#eef3f0,#132722);--g:light-dark(#00463c,#8fd0b8);--hl:light-dark(#dff0b8,#2f5a3f);--deep:#00463c;--lime:#e6f5c8;--co:#ff6f59;
+--e5:light-dark(#00463c,#d5f2a6);--e4:light-dark(#2f7d6b,#94c98a);--e3:light-dark(#6fae9c,#5f9c78);--e2:light-dark(#a9d0c3,#41705d);--e1:light-dark(#d3e6df,#2f5147);--e0:light-dark(#e4e4e1,#223430)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,4.5vw,64px) max(5vw,16px)}.band>*,nav>div,footer>div{max-width:1240px;margin-inline:auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0 0 14px;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(25px,2.8vw,34px)}h3{font-size:19px;line-height:1.25;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}a{color:var(--g)}.nt{color:var(--mut);font-size:14px}
+:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+nav{background:var(--deep);color:#fff;padding:0 max(5vw,16px)}nav>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:24px}
+nav a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}nav b{font:700 19px "Inter Tight",Inter,sans-serif}
+nav span{display:flex;gap:clamp(14px,2.4vw,28px)}nav span a{font-size:15px;border-bottom:3px solid transparent;border-top:3px solid transparent}nav span a[aria-current]{border-bottom-color:var(--co)}
+.empty{min-height:62vh}.post{padding:22px 0;border-top:1px solid var(--line);max-width:760px}.post p{margin-bottom:6px}.post h2 a{color:inherit;text-decoration:none}.post h2 a:hover{text-decoration:underline}#n2{background:#00352d}#n2 a{min-height:44px}#n2 span{justify-content:flex-start}
+.hero{background:var(--deep);color:#fff;padding-block:clamp(16px,2vw,28px) clamp(28px,3vw,44px)}
+.hero>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px 32px;align-items:center}
+.hero p{font-size:18px;color:#dcebe3}.hero .nt{color:#b9d2c7;font-size:14px;margin:14px 0 0}
+.bt{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.bt a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;text-decoration:none;font-weight:600;background:var(--lime);color:#00332b}.bt a+a{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffff80}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--co);margin-right:7px}
+#rad{display:block;width:100%}#rad text{font-size:13px;font-weight:600;fill:#fff;dominant-baseline:central}#rad a{cursor:pointer}#rad a:hover text{text-decoration:underline}
+.soft{background:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:36px 64px}
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:0 0 16px}.lg i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px}
+.row{display:grid;grid-template-columns:172px minmax(0,1fr);gap:14px;align-items:center;padding:4px 0;color:inherit;text-decoration:none;font-size:15px;line-height:1.25}
+.row:hover span:first-child{text-decoration:underline}.row .sb{display:flex;align-items:center;gap:2px;height:22px}.sb i{height:100%;display:block}.sb em{white-space:nowrap;font-style:normal;font-size:14px;color:var(--mut);padding-left:8px;font-variant-numeric:tabular-nums}
+.cb{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:2px 12px;font-size:15px;margin:0 0 12px}.cb i{height:14px;background:var(--g);align-self:center}.cb span{grid-column:1/-1}.cb b{font-variant-numeric:tabular-nums}
+ol.st{list-style:none;margin:0;padding:0}ol.st li{padding:10px 0 10px 18px;border-left:3px solid var(--g);margin-left:calc(var(--k)*22px)}ol.st small{display:block;color:var(--mut);font-size:14px}
+.gr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:28px 36px}.gr p{font-size:15px;margin-bottom:8px}.gr b{font:700 34px/1 "Inter Tight",Inter,sans-serif;display:block;margin-bottom:8px}
+.ctl{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end;margin:18px auto 16px}.ctl label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
+button,select,input{font:inherit;min-height:44px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 12px}select{max-width:100%}button{cursor:pointer}
+.s input{width:min(300px,86vw)}.seg{display:flex;flex-wrap:wrap}.seg button{border-radius:0;margin-left:-1px;font-size:15px}.seg button[aria-pressed=true]{background:var(--deep);color:#fff}
+.scroll{overflow-x:auto}#tree{display:block}#tree text{font-size:14px;fill:var(--ink);dominant-baseline:central}#tree .n{cursor:pointer;outline:none}#tree .n:focus-visible rect{stroke:var(--co);stroke-width:2}
+#tree .c,#tree .hd{fill:var(--mut);font-size:13px}#tree .d0,#tree .d1{font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.35}th{text-align:left;font-weight:600;color:var(--mut);font-size:14px;border-bottom:2px solid var(--ink);padding:8px 14px 8px 0;vertical-align:bottom}td{border-bottom:1px solid var(--line);padding:11px 14px 11px 0;vertical-align:top}
+td a{font-weight:600;text-decoration:none}td a:hover{text-decoration:underline}td small{display:block;color:var(--mut);font-size:14px}
+.pill{display:inline-block;min-width:92px;padding:2px 9px;border-radius:4px;font-size:14px;text-align:center}
+.e5{background:var(--e5);color:var(--bg)}.e4{background:var(--e4);color:light-dark(#fff,#0c1a17)}.e3{background:var(--e3);color:light-dark(#06251f,#0c1a17)}.e2{background:var(--e2);color:light-dark(#06251f,#fff)}.e1{background:var(--e1)}.e0{background:var(--e0)}
+.cr{font-size:15px;color:var(--mut);margin-bottom:14px}.fx{background:var(--soft);padding:16px 18px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;margin:0 0 14px}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:9px 18px;font-size:15px}dt{color:var(--mut)}dd{margin:0;overflow-wrap:anywhere}
+.tv{display:grid;grid-template-columns:138px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:15px;margin:8px 0}.tv div{position:relative;height:18px;background:var(--soft)}.tv i{position:absolute;height:100%;background:var(--g)}.tv u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--co)}.tv b{text-align:right;font-variant-numeric:tabular-nums}
+.nb{columns:2 260px;column-gap:48px;padding:0;margin:0 auto;list-style:none}.nb li{break-inside:avoid;padding:5px 0}
+.mt>*{max-width:820px}.mt h2{margin-top:44px;font-size:26px}.mt li{margin-bottom:6px}
+footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size:14px}footer a{color:#fff}footer p{max-width:80ch}.tl a{display:inline-block;padding:4px 0;margin-right:10px}
+@media(max-width:570px){.wd{display:none}}
+@media(max-width:900px){.hero>div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ctl .s,.ctl label:has(.seg){grid-column:1/-1}.ctl select,.s input{width:100%}.row{grid-template-columns:124px minmax(0,1fr);gap:10px;font-size:14px}nav>div{padding-top:4px}nav span{width:100%;justify-content:space-between}#n2 span{justify-content:space-between}#n2>div{padding-top:0}
+.stack thead{display:none}.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0;display:grid;grid-template-columns:112px minmax(0,1fr)}.stack td::before{content:attr(data-l);color:var(--mut)}.stack td:first-child{display:block;font-size:16px}.stack td:first-child::before{content:none}.pill{place-self:start}
+.seg{width:100%}.seg button{flex:1;padding:0 5px;font-size:14px}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:10px}.tv{grid-template-columns:112px minmax(0,1fr) 36px}}
+
+.wide h2{margin:44px 0 8px;font-size:26px}.wide h3{margin:26px 0 4px}.wide td:first-child{width:34%}.wide code{font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}.th a{margin-right:14px;display:inline-block;padding:4px 0}
+@media(max-width:600px){.wide td:first-child{width:auto}}
+</style></head><body>
+<nav aria-label="Main"><div><a href="../#factors"><b>Open Wealth</b></a><span><a href="../#about">About me</a><a href="../#factors" aria-current="page">Factors</a><a href="../#blogs">Blogs</a></span></div></nav>
+<main class="band"><div class="wide">
+<p class="cr"><a href="../#factors">Factors</a> › Expectations and positioning</p>
+<h1>Sentiment signals</h1>
+<p>50 sentiment signals from academic research and practice, sorted into Analyst expectations, News and text, Option-implied views and Investor behaviour. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
+<p><a href="../#theme-sentiment">Search and filter these signals</a></p>
+<h2>Analyst expectations</h2>
+<h3>Forecast revisions and surprises</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D546">Analyst EPS revision</a><small>Change in consensus EPS / price or prior consensus</small></td><td data-l="Formula"><code>(EPS_F1 - EPS_F1[-1m]) / PRC[-1m]. Six-month version: sum of this over 6 months. Ratio version: EPS_F1 / EPS_F1[-1m]</code></td><td data-l="Reference">Hawkins, Chamberlin, Daniel (1984); Chan, Jegadeesh, Lakonishok (1996)</td></tr>
+<tr><td><a href="../#D547">Revision breadth</a><small>(Upgrades - downgrades) / number of estimates</small></td><td data-l="Formula"><code>(N_UP - N_DOWN) / N_EST</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D548">Up or down forecast indicator</a><small>1 if mean forecast rose (or fell) this month</small></td><td data-l="Formula"><code>I(EPS_F1 &gt; EPS_F1[-1m])</code></td><td data-l="Reference">Barber et al. (2001)</td></tr>
+<tr><td><a href="../#D549">Revenue forecast revision</a><small>Change in consensus sales</small></td><td data-l="Formula"><code>SPS_F12 / SPS_F12[-1m] - 1</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D550">Cash flow or dividend forecast revision</a><small>Change in consensus CFO, FCF or DPS</small></td><td data-l="Formula"><code>(CFPS_F12 - CFPS_F12[-1m]) / PRC[-1m]</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D551">Target price revision</a><small>Change in consensus target price</small></td><td data-l="Formula"><code>TP / TP[-1m] - 1</code></td><td data-l="Reference">Brav and Lehavy (2003)</td></tr>
+<tr><td><a href="../#D553">Forecast revision given accruals</a><small>Revision direction within high-accrual firms</small></td><td data-l="Formula"><code>I(EPS_F1 &gt; EPS_F1[-1m]), only if Operating accruals is in the upper half</code></td><td data-l="Reference">Barth and Hutton (2004)</td></tr>
+<tr><td><a href="../#D563">Analyst whisper or smart estimate gap</a><small>Accuracy-weighted estimate minus consensus</small></td><td data-l="Formula"><code>(EPS_SMART - EPS_CONS) / |EPS_CONS|</code></td><td data-l="Reference">Practitioner usage</td></tr>
+<tr><td><a href="../#D564">Management guidance surprise</a><small>Guidance relative to consensus</small></td><td data-l="Formula"><code>(EPS_GUID - EPS_CONS) / PRC</code></td><td data-l="Reference">Anilowski, Feng, Skinner (2007)</td></tr>
+</tbody></table>
+<h3>Recommendations and price targets</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D552">Target price implied return</a><small>Consensus target price / price - 1</small></td><td data-l="Formula"><code>TP / PRC - 1</code></td><td data-l="Reference">Brav and Lehavy (2003)</td></tr>
+<tr><td><a href="../#D554">Consensus recommendation</a><small>Mean analyst recommendation (higher = more favourable)</small></td><td data-l="Formula"><code>avg over analysts of (6 - REC_SC), with REC_SC from 1 = strong buy to 5 = sell</code></td><td data-l="Reference">Barber, Lehavy, McNichols, Trueman (2001)</td></tr>
+<tr><td><a href="../#D555">Change in recommendation</a><small>Change in mean recommendation</small></td><td data-l="Formula"><code>avg(6 - REC_SC) - avg(6 - REC_SC)[-1m]</code></td><td data-l="Reference">Jegadeesh et al. (2004)</td></tr>
+<tr><td><a href="../#D556">Recommendation versus short interest</a><small>Favourable recommendation with low short interest versus the reverse</small></td><td data-l="Formula"><code>1 if avg(6 - REC_SC) is in the top quintile and SI/SHARES in the bottom quintile, 0 if the reverse</code></td><td data-l="Reference">Drake, Rees and Swanson (2011)</td></tr>
+</tbody></table>
+<h3>Forecast dispersion and bias</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D537">Long- versus short-term forecast disparity</a><small>Long-term growth forecast minus implied short-term growth</small></td><td data-l="Formula"><code>LTG - 100*(EPS_F1 - EPS)/|EPS|</code></td><td data-l="Reference">Da and Warachka (2011)</td></tr>
+<tr><td><a href="../#D538">Characteristic-based earnings forecast versus analysts</a><small>Fundamental-model forecast minus analyst consensus</small></td><td data-l="Formula"><code>(EPS_MODEL - EPS_F1) / PRC, with EPS_MODEL fitted from EPS, AT, DIV, OACC and I(EPS &lt; 0)</code></td><td data-l="Reference">So (2013)</td></tr>
+<tr><td><a href="../#D557">Analyst forecast dispersion</a><small>Standard deviation of EPS forecasts / mean</small></td><td data-l="Formula"><code>EPS_SD / |EPS_F1|</code></td><td data-l="Reference">Diether, Malloy, Scherbina (2002)</td></tr>
+<tr><td><a href="../#D558">Long-term forecast dispersion</a><small>Dispersion of long-term growth forecasts</small></td><td data-l="Formula"><code>LTG_SD</code></td><td data-l="Reference">Anderson, Ghysels, and Juergens (2005)</td></tr>
+<tr><td><a href="../#D559">Analyst optimism</a><small>(Analyst-based value - historical value) / historical value</small></td><td data-l="Formula"><code>(V_AN - V_HIST) / |V_HIST|, with V_AN from Analyst-based intrinsic value to price and V_HIST from Intrinsic value to price, both times ME</code></td><td data-l="Reference">Frankel and Lee (1998)</td></tr>
+<tr><td><a href="../#D560">Predicted analyst forecast error</a><small>Fitted forecast error from growth, B/M, optimism ranks</small></td><td data-l="Formula"><code>Fitted value of the forecast error (EPS_ACT - EPS_F1)/PRC from a cross-sectional regression on rank(SALE/SALE[-5y] - 1), rank(BE/ME), rank(Analyst optimism) and rank(LTG)</code></td><td data-l="Reference">Frankel and Lee (1998)</td></tr>
+</tbody></table>
+<h3>Analyst coverage</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D561">Analyst coverage</a><small>Number of analysts</small></td><td data-l="Formula"><code>N_EST</code></td><td data-l="Reference">Elgers, Lo, Pfeiffer (2001)</td></tr>
+<tr><td><a href="../#D562">Decline in analyst coverage</a><small>1 if coverage fell</small></td><td data-l="Formula"><code>I(N_EST &lt; N_EST[-3m])</code></td><td data-l="Reference">Scherbina (2008)</td></tr>
+</tbody></table>
+<h2>News and text</h2>
+<h3>News</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D565">News sentiment</a><small>Net positive tone of recent news</small></td><td data-l="Formula"><code>(NEWS_POS - NEWS_NEG) / (NEWS_POS + NEWS_NEG), last 1 to 30 days</code></td><td data-l="Reference">Tetlock, Saar-Tsechansky, Macskassy (2008)</td></tr>
+<tr><td><a href="../#D566">Machine-learned news score</a><small>Supervised or LLM-based news return prediction</small></td><td data-l="Formula"><code>f(NEWS_TEXT) = predicted next-day RETD or probability of a positive return, f estimated by a supervised model or an LLM</code></td><td data-l="Reference">Ke, Kelly, Xiu (2019)</td></tr>
+<tr><td><a href="../#D567">Media coverage</a><small>Number of news articles</small></td><td data-l="Formula"><code>log(1 + NEWS_N), last month</code></td><td data-l="Reference">Fang and Peress (2009)</td></tr>
+<tr><td><a href="../#D575">Information intensity (8-K frequency)</a><small>Frequency of current report filings</small></td><td data-l="Formula"><code>number of FILINGS_8K in the last 12 months</code></td><td data-l="Reference">Zhao (2012)</td></tr>
+</tbody></table>
+<h3>Filings and calls</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D568">10-K or 10-Q text change</a><small>Document similarity to last year&#x27;s filing (higher = more similar)</small></td><td data-l="Formula"><code>cosine(TF(FILING), TF(FILING[-1y])), TF = vector of word counts</code></td><td data-l="Reference">Cohen, Malloy, Nguyen (2020)</td></tr>
+<tr><td><a href="../#D569">Negative tone in filings</a><small>Share of negative finance words in 10-K</small></td><td data-l="Formula"><code>number of negative words in FILING / total words in FILING</code></td><td data-l="Reference">Loughran and McDonald (2011)</td></tr>
+<tr><td><a href="../#D570">Earnings call tone</a><small>Net positive tone of conference calls</small></td><td data-l="Formula"><code>(positive words - negative words) / total words in CALL_TEXT</code></td><td data-l="Reference">Price, Doran, Peterson, Bliss (2012)</td></tr>
+</tbody></table>
+<h3>Employee and customer reviews</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D573">Employer reviews</a><small>Change in employee-submitted firm ratings</small></td><td data-l="Formula"><code>EMP_RATING - EMP_RATING[-3m]</code></td><td data-l="Reference">Green, Huang, Wen, Zhou (2019)</td></tr>
+<tr><td><a href="../#D574">Customer reviews and app or web traffic</a><small>Abnormal consumer ratings, card spend or web traffic</small></td><td data-l="Formula"><code>avg(ALT_METRIC, 1m) - avg(ALT_METRIC, prior 12m)</code></td><td data-l="Reference">Huang (2018)</td></tr>
+</tbody></table>
+<h2>Option-implied views</h2>
+<h3>Implied volatility spreads and skew</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D577">Call minus put implied volatility</a><small>ATM call IV - ATM put IV</small></td><td data-l="Formula"><code>IV_CALL_ATM - IV_PUT_ATM</code></td><td data-l="Reference">Bali and Hovakimian (2009); Cremers and Weinbaum (2010)</td></tr>
+<tr><td><a href="../#D578">Put minus call implied volatility (smile slope)</a><small>ATM put IV - ATM call IV from the volatility surface</small></td><td data-l="Formula"><code>IV_PUT_ATM - IV_CALL_ATM, 30 days, absolute delta 0.50</code></td><td data-l="Reference">Yan (2011)</td></tr>
+<tr><td><a href="../#D579">Implied volatility smirk</a><small>OTM put IV - ATM call IV</small></td><td data-l="Formula"><code>IV_PUT_OTM - IV_CALL_ATM, 10 to 60 days</code></td><td data-l="Reference">Xing, Zhang, Zhao (2010)</td></tr>
+<tr><td><a href="../#D580">Change in call implied volatility</a><small>Monthly change in ATM call IV</small></td><td data-l="Formula"><code>IV_CALL_ATM - IV_CALL_ATM[-1m]</code></td><td data-l="Reference">An, Ang, Bali, Cakici (2014)</td></tr>
+<tr><td><a href="../#D581">Change in put implied volatility</a><small>Monthly change in ATM put IV</small></td><td data-l="Formula"><code>IV_PUT_ATM - IV_PUT_ATM[-1m]</code></td><td data-l="Reference">An, Ang, Bali, Cakici (2014)</td></tr>
+<tr><td><a href="../#D582">Change in put-call IV spread</a><small>Change in put IV minus change in call IV</small></td><td data-l="Formula"><code>(IV_PUT_ATM - IV_PUT_ATM[-1m]) - (IV_CALL_ATM - IV_CALL_ATM[-1m])</code></td><td data-l="Reference">An, Ang, Bali, Cakici (2014)</td></tr>
+<tr><td><a href="../#D583">Risk-neutral skewness</a><small>Option-implied skewness</small></td><td data-l="Formula"><code>[exp(rT)*(W3 - 3*mu*V2) + 2*mu^3] / [exp(rT)*V2 - mu^2]^1.5, with V2 and W3 = prices of the squared and cubed log-return contracts integrated over OPT_PRC across strikes, PRC and RF</code></td><td data-l="Reference">Conrad, Dittmar, Ghysels (2013); Stilger, Kostakis, Poon (2017)</td></tr>
+</tbody></table>
+<h3>Option volume</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D584">Option to stock volume</a><small>Option volume / stock volume</small></td><td data-l="Formula"><code>OPT_VOL / VOL</code></td><td data-l="Reference">Johnson and So (2012)</td></tr>
+<tr><td><a href="../#D585">Abnormal option to stock volume</a><small>Option/stock volume relative to its 6-month mean</small></td><td data-l="Formula"><code>(OPT_VOL/VOL) / avg(OPT_VOL/VOL, months -6 to -1)</code></td><td data-l="Reference">Johnson and So (2012)</td></tr>
+<tr><td><a href="../#D586">Put-call volume ratio</a><small>Put volume / total option volume</small></td><td data-l="Formula"><code>PUT_VOL / OPT_VOL</code></td><td data-l="Reference">Pan and Poteshman (2006)</td></tr>
+</tbody></table>
+<h2>Investor behaviour</h2>
+<h3>Lottery demand and salience</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D539">Max return scaled by volatility</a><small>Five highest returns / volatility</small></td><td data-l="Formula"><code>avg of the five highest RETD, 21d / std(RETD, 252d)</code></td><td data-l="Reference">Asness, Frazzini, Gormsen, Pedersen (2020)</td></tr>
+<tr><td><a href="../#D540">Total skewness</a><small>Skewness of daily returns over the past month</small></td><td data-l="Formula"><code>skew(RETD - RF, 21d)</code></td><td data-l="Reference">Bali, Engle, Murray (2016)</td></tr>
+<tr><td><a href="../#D541">Idiosyncratic skewness</a><small>Skewness of CAPM, FF3 or q-factor residuals</small></td><td data-l="Formula"><code>skew(e, 21d), with e from RETD - RF = a + b*MKTRF + s*SMB + h*HML + e</code></td><td data-l="Reference">Bali, Engle, Murray (2016)</td></tr>
+<tr><td><a href="../#D542">Expected idiosyncratic skewness</a><small>Forecast of idiosyncratic skewness from firm characteristics</small></td><td data-l="Formula"><code>Fitted value of future skew(e) from a cross-sectional regression on past skew(e), std(e), Momentum, VOL/SHARES, size and industry dummies, with e = residual of RETD on MKTRF, SMB and HML</code></td><td data-l="Reference">Boyer, Mitton, Vorkink (2010)</td></tr>
+<tr><td><a href="../#D543">Realised skewness (intraday)</a><small>Skewness of intraday returns</small></td><td data-l="Formula"><code>sqrt(n) * sum(RETI^3) / (sum(RETI^2))^1.5, n intraday returns per day, averaged over 5 days</code></td><td data-l="Reference">Amaya, Christoffersen, Jacobs, Vasquez (2015)</td></tr>
+<tr><td><a href="../#D544">Prospect theory value</a><small>Prospect-theory value of the past 60-month return distribution</small></td><td data-l="Formula"><code>sum over i of pi_i * v(RET_i - RM_i), 60 months sorted by size, with v(x) = x^0.88 for gains and -2.25*(-x)^0.88 for losses, and pi_i = cumulative prospect theory probability weights</code></td><td data-l="Reference">Barberis, Mukherjee, Wang (2016)</td></tr>
+<tr><td><a href="../#D545">Salience of returns</a><small>Covariance of salience weights and daily returns</small></td><td data-l="Formula"><code>cov(w, RETD, 21d), with w = salience weight that declines with the rank of |RETD - RMD| / (|RETD| + |RMD| + 0.1)</code></td><td data-l="Reference">Cosemans and Frehen (2021)</td></tr>
+</tbody></table>
+<h3>Attention and social media</h3>
+<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td><a href="../#D571">Abnormal search attention</a><small>Search volume relative to its recent level</small></td><td data-l="Formula"><code>log(SVI) - log(median(SVI, 8w))</code></td><td data-l="Reference">Da, Engelberg, Gao (2011)</td></tr>
+<tr><td><a href="../#D572">Social media sentiment</a><small>Net bullishness on message boards or social platforms</small></td><td data-l="Formula"><code>(POST_BULL - POST_BEAR) / (POST_BULL + POST_BEAR)</code></td><td data-l="Reference">Antweiler and Frank (2004); Chen, De, Hu, Hwang (2014)</td></tr>
+<tr><td><a href="../#D576">Ticker or name fluency</a><small>Clever or easily pronounced ticker</small></td><td data-l="Formula"><code>I(ticker is a pronounceable or meaningful word), from TICKER</code></td><td data-l="Reference">Head, Smith, Wilson (2009)</td></tr>
+</tbody></table>
+<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="positioning.html">Positioning</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
+</div></main>
+<footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="../#method">Method and sources</a></p></div></footer>
+</body></html>

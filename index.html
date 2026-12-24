@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Open Wealth signal taxonomy</title>
+<title>Open Wealth: stock signals and factor investing research</title>
 <meta name="claude:search" content="Website presenting a taxonomy of 692 stock return signals (factor zoo). Visitors open a tree of themes and categories, search and filter a signal table, and read a page per signal with formula, source and replication evidence. Deep green first screen with a radial tree.">
-<meta name="description" content="A taxonomy of 692 stock-level signals from academic research and practice, with definitions, formulas, sources and replication evidence.">
-<meta property="og:title" content="Open Wealth signal taxonomy"><meta property="og:description" content="692 stock signals in one taxonomy, with definitions, formulas and evidence.">
+<meta name="description" content="Open Wealth sorts 692 stock return signals (the factor zoo) into one taxonomy, with formulas, sources and evidence, and publishes articles on factor investing and backtests.">
+<link rel="canonical" href="https://open-wealth.ch/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Open Wealth","url":"https://open-wealth.ch/"}</script>
+<meta property="og:type" content="website"><meta property="og:url" content="https://open-wealth.ch/"><meta property="og:title" content="Open Wealth: stock signals and factor investing research"><meta property="og:description" content="692 stock signals in one taxonomy, with definitions, formulas and evidence.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -51,7 +53,7 @@ dl{margin:0;display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap
 .tv{display:grid;grid-template-columns:138px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:15px;margin:8px 0}.tv div{position:relative;height:18px;background:var(--soft)}.tv i{position:absolute;height:100%;background:var(--g)}.tv u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--co)}.tv b{text-align:right;font-variant-numeric:tabular-nums}
 .nb{columns:2 260px;column-gap:48px;padding:0;margin:0 auto;list-style:none}.nb li{break-inside:avoid;padding:5px 0}
 .mt>*{max-width:820px}.mt h2{margin-top:44px;font-size:26px}.mt li{margin-bottom:6px}
-footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size:14px}footer a{color:#fff}footer p{max-width:80ch}
+footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size:14px}footer a{color:#fff}footer p{max-width:80ch}.tl a{display:inline-block;padding:4px 0;margin-right:10px}
 @media(max-width:570px){.wd{display:none}}
 @media(max-width:900px){.hero>div{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.ctl .s,.ctl label:has(.seg){grid-column:1/-1}.ctl select,.s input{width:100%}.row{grid-template-columns:124px minmax(0,1fr);gap:10px;font-size:14px}nav>div{padding-top:4px}nav span{width:100%;justify-content:space-between}#n2 span{justify-content:space-between}#n2>div{padding-top:0}
@@ -163,7 +165,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <li>Public methodology documents from MSCI, Barra, S&amp;P, FTSE Russell and FactSet</li></ul>
 </div></section></div>
 </main>
-<footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="#method">Method and sources</a></p></div></footer>
+<footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p class="tl">Signals by theme: <a href="factors/value.html">Value</a> <a href="factors/quality.html">Quality</a> <a href="factors/profitability.html">Profitability</a> <a href="factors/growth.html">Growth</a> <a href="factors/investment.html">Investment</a> <a href="factors/intangibles.html">Intangibles</a> <a href="factors/momentum.html">Momentum</a> <a href="factors/volatility.html">Volatility</a> <a href="factors/size.html">Size</a> <a href="factors/liquidity.html">Liquidity</a> <a href="factors/seasonality.html">Seasonality</a> <a href="factors/sentiment.html">Sentiment</a> <a href="factors/positioning.html">Positioning</a> <a href="factors/sustainability.html">Sustainability</a> <a href="factors/macro-sensitivity.html">Macro sensitivity</a> <a href="factors/structure-and-events.html">Structure and events</a></p><p><a href="#method">Method and sources</a></p></div></footer>
 <script src="data.js"></script>
 <script>{
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -256,7 +258,7 @@ function go(first){const h=location.hash.slice(1)||'factors',t=themes.find(x=>sl
  document.querySelectorAll('[data-v]').forEach(e=>e.hidden=e.dataset.v!=v);
  $('n2').hidden=top;const cur=(id,x)=>document.querySelectorAll(id+' span a, '+id+'>a').forEach(a=>a.getAttribute('href')=='#'+x?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  cur('nav:not(#n2)',top?v:'factors');cur('#n2',v=='signal'?'signals':v);
- const nm={factors:'',about:'About me',blogs:'Blogs',taxonomy:'Taxonomy',signals:t||'All signals',method:'Method',signal:by[h]?.n}[v];document.title=nm?nm+' | Open Wealth':'Open Wealth signal taxonomy';
+ const nm={factors:'',about:'About me',blogs:'Blogs',taxonomy:'Taxonomy',signals:t||'All signals',method:'Method',signal:by[h]?.n}[v];document.title=nm?nm+' | Open Wealth':'Open Wealth: stock signals and factor investing research';
  if(first!==true){scrollTo(0,0);$('main').focus({preventScroll:true})}if(v=='factors')radial();if(v=='taxonomy')draw()}
 addEventListener('hashchange',go);table();go(true);
 let w0=innerWidth;addEventListener('resize',()=>{if(innerWidth!=w0){w0=innerWidth;radial();draw()}});document.fonts?.ready.then(()=>{radial();draw()});
