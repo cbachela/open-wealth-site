@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Volatility: 33 stock signals with formulas | Open Wealth</title>
-<meta name="description" content="33 volatility signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
+<title>Volatility: 27 stock signals with formulas | Open Wealth</title>
+<meta name="description" content="27 volatility signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
 <link rel="canonical" href="https://open-wealth.ch/factors/volatility.html">
-<meta property="og:type" content="website"><meta property="og:title" content="Volatility: 33 stock signals with formulas"><meta property="og:description" content="33 volatility signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/volatility.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Volatility: 27 stock signals with formulas"><meta property="og:description" content="27 volatility signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/volatility.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Volatility signals", "url": "https://open-wealth.ch/factors/volatility.html", "isPartOf": {"@type": "WebSite", "name": "Open Wealth", "url": "https://open-wealth.ch/"}}</script>
 <style>
@@ -66,7 +66,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <main class="band"><div class="wide">
 <p class="cr"><a href="../#factors">Factors</a> › Price and trading</p>
 <h1>Volatility signals</h1>
-<p>33 volatility signals from academic research and practice, sorted into Return volatility, Beta, Tail risk and Higher moments. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
+<p>27 volatility signals from academic research and practice, sorted into Return volatility, Beta, Tail risk and Higher moments. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
 <p><a href="../#theme-volatility">Search and filter these signals</a></p>
 <h2>Return volatility</h2>
 <h3>Total volatility</h3>
@@ -83,15 +83,6 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D481">Idiosyncratic volatility (FF3)</a><small>Fama-French 3-factor residual volatility, 21 days</small></td><td data-l="Formula"><code>std(e) from RETD - RF = a + b*MKTRF + s*SMB + h*HML + e, 21 days</code></td><td data-l="Reference">Ang, Hodrick, Xing, Zhang (2006)</td></tr>
 <tr><td><a href="../#D482">Idiosyncratic volatility (q-factor)</a><small>q-factor residual volatility, 21 days</small></td><td data-l="Formula"><code>std(e) from RETD - RF = a + b*MKTRF + s*ME_F + i*IA_F + r*ROE_F + e, 21 days</code></td><td data-l="Reference">Ang et al. (2006)</td></tr>
 <tr><td><a href="../#D483">Expected idiosyncratic volatility</a><small>EGARCH forecast of idiosyncratic volatility</small></td><td data-l="Formula"><code>sqrt(E[v]) with log(v) = w + sum(c_l*log(v[-l])) + sum(d_k*(theta*u[-k] + gamma*(|u[-k]| - sqrt(2/pi)))), u = standardised residual of RET - RF on MKTRF, SMB and HML</code></td><td data-l="Reference">Fu (2009)</td></tr>
-</tbody></table>
-<h3>Option-implied volatility</h3>
-<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
-<tr><td><a href="../#D497">Implied volatility level</a><small>ATM implied volatility</small></td><td data-l="Formula"><code>(IV_CALL_ATM + IV_PUT_ATM) / 2, 30 days</code></td><td data-l="Reference">Practitioner usage</td></tr>
-<tr><td><a href="../#D498">Realized minus implied volatility</a><small>30-day realized volatility - ATM IV</small></td><td data-l="Formula"><code>std(RETD, 21d)*sqrt(252) - (IV_CALL_ATM + IV_PUT_ATM)/2</code></td><td data-l="Reference">Bali and Hovakimian (2009)</td></tr>
-<tr><td><a href="../#D499">Variance risk premium</a><small>Model-free implied variance - realized variance</small></td><td data-l="Formula"><code>MFIV - sum(RETI^2, 21d), both annualised</code></td><td data-l="Reference">Carr and Wu (2009)</td></tr>
-<tr><td><a href="../#D500">Implied volatility term slope</a><small>Long-dated IV - short-dated IV</small></td><td data-l="Formula"><code>IV_LONG - IV_SHORT</code></td><td data-l="Reference">Vasquez (2017)</td></tr>
-<tr><td><a href="../#D501">Risk-neutral variance</a><small>Option-implied variance, total or up/down semivariance</small></td><td data-l="Formula"><code>(2*exp(rT)/T) * [integral of put OPT_PRC/K^2 for K below PRC + integral of call OPT_PRC/K^2 for K above PRC], with r = RF. Up and down parts are the two integrals</code></td><td data-l="Reference">Kadan and Tang (2020)</td></tr>
-<tr><td><a href="../#D502">Option-implied expected return</a><small>Expected return bound from risk-neutral variances</small></td><td data-l="Formula"><code>RF + SVIX_M^2 + 0.5*(SVIX_I^2 - SVIX_AVG^2), times (1 + RF)</code></td><td data-l="Reference">Martin and Wagner (2019); Kadan and Tang (2020)</td></tr>
 </tbody></table>
 <h2>Beta</h2>
 <table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
@@ -120,7 +111,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D495">Cokurtosis</a><small>Co-movement with cubed market return</small></td><td data-l="Formula"><code>E[(RETD - mean)*m^3] / (std(RETD) * std(MKTRF)^3), with m = MKTRF - mean, 252 days</code></td><td data-l="Reference">Dittmar (2002)</td></tr>
 <tr><td><a href="../#D496">Realised kurtosis (intraday)</a><small>Kurtosis of intraday returns</small></td><td data-l="Formula"><code>n * sum(RETI^4) / (sum(RETI^2))^2, n intraday returns per day, averaged over 5 days</code></td><td data-l="Reference">Amaya, Christoffersen, Jacobs, Vasquez (2015)</td></tr>
 </tbody></table>
-<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="momentum.html">Momentum</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
+<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="consumer-demand.html">Consumer demand</a> <a href="workforce-and-operations.html">Workforce and operations</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="momentum.html">Momentum</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="option-implied.html">Option-implied</a> <a href="credit-markets.html">Credit markets</a> <a href="supply-chain.html">Supply chain</a> <a href="peer-and-industry-links.html">Peer and industry links</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
 </div></main>
 <footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="../#method">Method and sources</a></p></div></footer>
 </body></html>

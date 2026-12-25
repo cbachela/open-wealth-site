@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Macro sensitivity: 14 stock signals with formulas | Open Wealth</title>
-<meta name="description" content="14 macro sensitivity signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
+<title>Macro sensitivity: 18 stock signals with formulas | Open Wealth</title>
+<meta name="description" content="18 macro sensitivity signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
 <link rel="canonical" href="https://open-wealth.ch/factors/macro-sensitivity.html">
-<meta property="og:type" content="website"><meta property="og:title" content="Macro sensitivity: 14 stock signals with formulas"><meta property="og:description" content="14 macro sensitivity signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/macro-sensitivity.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Macro sensitivity: 18 stock signals with formulas"><meta property="og:description" content="18 macro sensitivity signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/macro-sensitivity.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Macro sensitivity signals", "url": "https://open-wealth.ch/factors/macro-sensitivity.html", "isPartOf": {"@type": "WebSite", "name": "Open Wealth", "url": "https://open-wealth.ch/"}}</script>
 <style>
@@ -64,15 +64,16 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 </style></head><body>
 <nav aria-label="Main"><div><a href="../#factors"><b>Open Wealth</b></a><span><a href="../#about">About me</a><a href="../#factors" aria-current="page">Factors</a><a href="../#blogs">Blogs</a></span></div></nav>
 <main class="band"><div class="wide">
-<p class="cr"><a href="../#factors">Factors</a> › Context and exposures</p>
+<p class="cr"><a href="../#factors">Factors</a> › Exposures and context</p>
 <h1>Macro sensitivity signals</h1>
-<p>14 macro sensitivity signals from academic research and practice, sorted into Inflation and rates, Economic activity, Commodities and currencies and Uncertainty and risk appetite. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
+<p>18 macro sensitivity signals from academic research and practice, sorted into Inflation and rates, Economic activity, Commodities and currencies and Uncertainty and risk appetite. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
 <p><a href="../#theme-macro-sensitivity">Search and filter these signals</a></p>
 <h2>Inflation and rates</h2>
 <table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
 <tr><td><a href="../#D660">Inflation beta</a><small>Return sensitivity to inflation innovations</small></td><td data-l="Formula"><code>b from RET - RF = a + b*INFL_INN + c*MKTRF + e, 60 months</code></td><td data-l="Reference">Chen, Roll, Ross (1986); Boons, Duarte, de Roon, Szymanowska (2020)</td></tr>
 <tr><td><a href="../#D662">Interest rate or term spread beta</a><small>Return sensitivity to rates or the yield curve</small></td><td data-l="Formula"><code>b from RET - RF = a + b*Δ(TERM) + c*MKTRF + e, 60 months</code></td><td data-l="Reference">Fama and French (1993)</td></tr>
 <tr><td><a href="../#D663">Credit spread beta</a><small>Return sensitivity to the default spread</small></td><td data-l="Formula"><code>b from RET - RF = a + b*Δ(DEFSPR) + c*MKTRF + e, 60 months</code></td><td data-l="Reference">Fama and French (1993)</td></tr>
+<tr><td><a href="../#N26">Monetary policy exposure</a><small>Reaction of the stock to expansionary policy surprises</small></td><td data-l="Formula"><code>slope of the stock return on the expansionary policy surprise on central bank meeting days; or a fitted index from characteristics</code></td><td data-l="Reference">Ozdagli and Velikov (2020)</td></tr>
 </tbody></table>
 <h2>Economic activity</h2>
 <table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
@@ -81,6 +82,8 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D671">Cash-flow duration or cyclicality</a><small>Sensitivity of earnings to the business cycle</small></td><td data-l="Formula"><code>b from Δ1(NI)/AT = a + b*GDP_G + e, 10 years</code></td><td data-l="Reference">Practitioner usage</td></tr>
 <tr><td><a href="../#D672">Government demand exposure</a><small>Industry share of sales to government</small></td><td data-l="Formula"><code>share of own industry output bought by government (direct and indirect), from IO_TABLE</code></td><td data-l="Reference">Belo, Gala, Li (2013)</td></tr>
 <tr><td><a href="../#D673">Local economic conditions</a><small>State unemployment or housing collateral</small></td><td data-l="Formula"><code>weighted combination of STATE_UNEMP, STATE_INC growth and housing collateral STATE_HC in the state of HQ_LOC</code></td><td data-l="Reference">Korniotis and Kumar (2013)</td></tr>
+<tr><td><a href="../#N27">Expected growth beta</a><small>Sensitivity to economists&#x27; growth forecasts</small></td><td data-l="Formula"><code>slope of the stock return on the change in the consensus real GDP growth forecast, rolling 60 months</code></td><td data-l="Reference">Goetzmann, Watanabe, Watanabe (2024)</td></tr>
+<tr><td><a href="../#N29">Labour market tightness beta</a><small>Sensitivity to vacancies relative to unemployment</small></td><td data-l="Formula"><code>slope of the stock return on the change in the log vacancy-to-unemployment ratio, rolling 36 months</code></td><td data-l="Reference">Kuehn, Simutin, Wang (2013 working paper, published 2017)</td></tr>
 </tbody></table>
 <h2>Commodities and currencies</h2>
 <table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
@@ -93,8 +96,9 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D665">Economic uncertainty beta</a><small>Return sensitivity to the economic uncertainty index</small></td><td data-l="Formula"><code>b from RET - RF = a + b*UNC + c*MKTRF + d*SMB + f*HML + e, 60 months</code></td><td data-l="Reference">Bali, Brown, Tang (2017)</td></tr>
 <tr><td><a href="../#D668">Broker-dealer leverage beta</a><small>Return sensitivity to intermediary leverage</small></td><td data-l="Formula"><code>b from quarterly RET - RF = a + b*BDLEV + e, 40 quarters</code></td><td data-l="Reference">Adrian, Etula, Muir (2014)</td></tr>
 <tr><td><a href="../#D669">Sentiment beta</a><small>Return sensitivity to the investor sentiment index</small></td><td data-l="Formula"><code>b from RET - RF = a + b*Δ(SENT) + c*MKTRF + e, 60 months</code></td><td data-l="Reference">Baker and Wurgler (2006); Glushkov (2006)</td></tr>
+<tr><td><a href="../#N28">Geopolitical threat beta</a><small>Sensitivity to news on geopolitical threats</small></td><td data-l="Formula"><code>slope of the stock return on the change in the geopolitical threats index, rolling 60 months</code></td><td data-l="Reference">Gonçalves, Melone, Ricciardi (2025)</td></tr>
 </tbody></table>
-<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="sustainability.html">Sustainability</a> <a href="structure-and-events.html">Structure and events</a></p>
+<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="consumer-demand.html">Consumer demand</a> <a href="workforce-and-operations.html">Workforce and operations</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="option-implied.html">Option-implied</a> <a href="credit-markets.html">Credit markets</a> <a href="supply-chain.html">Supply chain</a> <a href="peer-and-industry-links.html">Peer and industry links</a> <a href="sustainability.html">Sustainability</a> <a href="structure-and-events.html">Structure and events</a></p>
 </div></main>
 <footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="../#method">Method and sources</a></p></div></footer>
 </body></html>

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sentiment: 50 stock signals with formulas | Open Wealth</title>
-<meta name="description" content="50 sentiment signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
+<title>Sentiment: 38 stock signals with formulas | Open Wealth</title>
+<meta name="description" content="38 sentiment signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
 <link rel="canonical" href="https://open-wealth.ch/factors/sentiment.html">
-<meta property="og:type" content="website"><meta property="og:title" content="Sentiment: 50 stock signals with formulas"><meta property="og:description" content="50 sentiment signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/sentiment.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Sentiment: 38 stock signals with formulas"><meta property="og:description" content="38 sentiment signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/sentiment.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Sentiment signals", "url": "https://open-wealth.ch/factors/sentiment.html", "isPartOf": {"@type": "WebSite", "name": "Open Wealth", "url": "https://open-wealth.ch/"}}</script>
 <style>
@@ -66,7 +66,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <main class="band"><div class="wide">
 <p class="cr"><a href="../#factors">Factors</a> › Expectations and positioning</p>
 <h1>Sentiment signals</h1>
-<p>50 sentiment signals from academic research and practice, sorted into Analyst expectations, News and text, Option-implied views and Investor behaviour. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
+<p>38 sentiment signals from academic research and practice, sorted into Analyst expectations, News and text and Investor behaviour. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
 <p><a href="../#theme-sentiment">Search and filter these signals</a></p>
 <h2>Analyst expectations</h2>
 <h3>Forecast revisions and surprises</h3>
@@ -116,28 +116,6 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D569">Negative tone in filings</a><small>Share of negative finance words in 10-K</small></td><td data-l="Formula"><code>number of negative words in FILING / total words in FILING</code></td><td data-l="Reference">Loughran and McDonald (2011)</td></tr>
 <tr><td><a href="../#D570">Earnings call tone</a><small>Net positive tone of conference calls</small></td><td data-l="Formula"><code>(positive words - negative words) / total words in CALL_TEXT</code></td><td data-l="Reference">Price, Doran, Peterson, Bliss (2012)</td></tr>
 </tbody></table>
-<h3>Employee and customer reviews</h3>
-<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
-<tr><td><a href="../#D573">Employer reviews</a><small>Change in employee-submitted firm ratings</small></td><td data-l="Formula"><code>EMP_RATING - EMP_RATING[-3m]</code></td><td data-l="Reference">Green, Huang, Wen, Zhou (2019)</td></tr>
-<tr><td><a href="../#D574">Customer reviews and app or web traffic</a><small>Abnormal consumer ratings, card spend or web traffic</small></td><td data-l="Formula"><code>avg(ALT_METRIC, 1m) - avg(ALT_METRIC, prior 12m)</code></td><td data-l="Reference">Huang (2018)</td></tr>
-</tbody></table>
-<h2>Option-implied views</h2>
-<h3>Implied volatility spreads and skew</h3>
-<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
-<tr><td><a href="../#D577">Call minus put implied volatility</a><small>ATM call IV - ATM put IV</small></td><td data-l="Formula"><code>IV_CALL_ATM - IV_PUT_ATM</code></td><td data-l="Reference">Bali and Hovakimian (2009); Cremers and Weinbaum (2010)</td></tr>
-<tr><td><a href="../#D578">Put minus call implied volatility (smile slope)</a><small>ATM put IV - ATM call IV from the volatility surface</small></td><td data-l="Formula"><code>IV_PUT_ATM - IV_CALL_ATM, 30 days, absolute delta 0.50</code></td><td data-l="Reference">Yan (2011)</td></tr>
-<tr><td><a href="../#D579">Implied volatility smirk</a><small>OTM put IV - ATM call IV</small></td><td data-l="Formula"><code>IV_PUT_OTM - IV_CALL_ATM, 10 to 60 days</code></td><td data-l="Reference">Xing, Zhang, Zhao (2010)</td></tr>
-<tr><td><a href="../#D580">Change in call implied volatility</a><small>Monthly change in ATM call IV</small></td><td data-l="Formula"><code>IV_CALL_ATM - IV_CALL_ATM[-1m]</code></td><td data-l="Reference">An, Ang, Bali, Cakici (2014)</td></tr>
-<tr><td><a href="../#D581">Change in put implied volatility</a><small>Monthly change in ATM put IV</small></td><td data-l="Formula"><code>IV_PUT_ATM - IV_PUT_ATM[-1m]</code></td><td data-l="Reference">An, Ang, Bali, Cakici (2014)</td></tr>
-<tr><td><a href="../#D582">Change in put-call IV spread</a><small>Change in put IV minus change in call IV</small></td><td data-l="Formula"><code>(IV_PUT_ATM - IV_PUT_ATM[-1m]) - (IV_CALL_ATM - IV_CALL_ATM[-1m])</code></td><td data-l="Reference">An, Ang, Bali, Cakici (2014)</td></tr>
-<tr><td><a href="../#D583">Risk-neutral skewness</a><small>Option-implied skewness</small></td><td data-l="Formula"><code>[exp(rT)*(W3 - 3*mu*V2) + 2*mu^3] / [exp(rT)*V2 - mu^2]^1.5, with V2 and W3 = prices of the squared and cubed log-return contracts integrated over OPT_PRC across strikes, PRC and RF</code></td><td data-l="Reference">Conrad, Dittmar, Ghysels (2013); Stilger, Kostakis, Poon (2017)</td></tr>
-</tbody></table>
-<h3>Option volume</h3>
-<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
-<tr><td><a href="../#D584">Option to stock volume</a><small>Option volume / stock volume</small></td><td data-l="Formula"><code>OPT_VOL / VOL</code></td><td data-l="Reference">Johnson and So (2012)</td></tr>
-<tr><td><a href="../#D585">Abnormal option to stock volume</a><small>Option/stock volume relative to its 6-month mean</small></td><td data-l="Formula"><code>(OPT_VOL/VOL) / avg(OPT_VOL/VOL, months -6 to -1)</code></td><td data-l="Reference">Johnson and So (2012)</td></tr>
-<tr><td><a href="../#D586">Put-call volume ratio</a><small>Put volume / total option volume</small></td><td data-l="Formula"><code>PUT_VOL / OPT_VOL</code></td><td data-l="Reference">Pan and Poteshman (2006)</td></tr>
-</tbody></table>
 <h2>Investor behaviour</h2>
 <h3>Lottery demand and salience</h3>
 <table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
@@ -155,7 +133,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D572">Social media sentiment</a><small>Net bullishness on message boards or social platforms</small></td><td data-l="Formula"><code>(POST_BULL - POST_BEAR) / (POST_BULL + POST_BEAR)</code></td><td data-l="Reference">Antweiler and Frank (2004); Chen, De, Hu, Hwang (2014)</td></tr>
 <tr><td><a href="../#D576">Ticker or name fluency</a><small>Clever or easily pronounced ticker</small></td><td data-l="Formula"><code>I(ticker is a pronounceable or meaningful word), from TICKER</code></td><td data-l="Reference">Head, Smith, Wilson (2009)</td></tr>
 </tbody></table>
-<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="positioning.html">Positioning</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
+<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="consumer-demand.html">Consumer demand</a> <a href="workforce-and-operations.html">Workforce and operations</a> <a href="positioning.html">Positioning</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="option-implied.html">Option-implied</a> <a href="credit-markets.html">Credit markets</a> <a href="supply-chain.html">Supply chain</a> <a href="peer-and-industry-links.html">Peer and industry links</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
 </div></main>
 <footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="../#method">Method and sources</a></p></div></footer>
 </body></html>

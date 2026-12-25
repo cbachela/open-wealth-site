@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Momentum: 60 stock signals with formulas | Open Wealth</title>
-<meta name="description" content="60 momentum signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
+<title>Momentum: 48 stock signals with formulas | Open Wealth</title>
+<meta name="description" content="48 momentum signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
 <link rel="canonical" href="https://open-wealth.ch/factors/momentum.html">
-<meta property="og:type" content="website"><meta property="og:title" content="Momentum: 60 stock signals with formulas"><meta property="og:description" content="60 momentum signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/momentum.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Momentum: 48 stock signals with formulas"><meta property="og:description" content="48 momentum signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/momentum.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Momentum signals", "url": "https://open-wealth.ch/factors/momentum.html", "isPartOf": {"@type": "WebSite", "name": "Open Wealth", "url": "https://open-wealth.ch/"}}</script>
 <style>
@@ -66,7 +66,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <main class="band"><div class="wide">
 <p class="cr"><a href="../#factors">Factors</a> › Price and trading</p>
 <h1>Momentum signals</h1>
-<p>60 momentum signals from academic research and practice, sorted into Price momentum, Residual momentum, Fundamental momentum, Linked-firm momentum and Reversal. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
+<p>48 momentum signals from academic research and practice, sorted into Price momentum, Residual momentum, Fundamental momentum and Reversal. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
 <p><a href="../#theme-momentum">Search and filter these signals</a></p>
 <h2>Price momentum</h2>
 <h3>Past-return momentum</h3>
@@ -128,28 +128,6 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D421">Change in CFO to assets</a><small>1-year or 5-year change in CFO / assets</small></td><td data-l="Formula"><code>Δ1(CFO/AT)</code></td><td data-l="Reference">Bouchaud et al. (2019)</td></tr>
 <tr><td><a href="../#D422">Fundamental momentum composite (FIR)</a><small>Fitted return from trends in seven profitability measures</small></td><td data-l="Formula"><code>sum over k of b_k * MA_k, fitted return from monthly cross-sectional regressions on 1, 2, 4 and 8-quarter moving averages MA_k of NIQ/BEQ, NIQ/ATQ, EPSQ, accrual-based and cash-based operating profit to BEQ, GPQ/ATQ and DIV/NI</code></td><td data-l="Reference">Huang, Zhang, Zhou, Zhu (Twin Momentum, working paper)</td></tr>
 </tbody></table>
-<h2>Linked-firm momentum</h2>
-<h3>Industry links</h3>
-<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
-<tr><td><a href="../#D423">Industry earnings lead-lag</a><small>Average earnings surprise of large firms in the same industry</small></td><td data-l="Formula"><code>avg of Standardized unexpected earnings over the largest 30% of firms by ME in the same industry</code></td><td data-l="Reference">Hou (2007)</td></tr>
-<tr><td><a href="../#D450">Industry momentum</a><small>6-month return of the firm&#x27;s industry</small></td><td data-l="Formula"><code>ME-weighted avg over the industry of (TRI/TRI[-6m] - 1)</code></td><td data-l="Reference">Moskowitz and Grinblatt (1999)</td></tr>
-<tr><td><a href="../#D452">Industry lead-lag</a><small>Last-month return of the largest firms in the industry</small></td><td data-l="Formula"><code>avg(RET) over the largest 30% of firms by ME in the same industry</code></td><td data-l="Reference">Hou (2007)</td></tr>
-</tbody></table>
-<h3>Supply-chain links</h3>
-<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
-<tr><td><a href="../#D453">Customer momentum</a><small>Lagged return of principal customers</small></td><td data-l="Formula"><code>avg of RET[-1m] over the firm&#x27;s customers in CUST_LINK</code></td><td data-l="Reference">Cohen and Frazzini (2008)</td></tr>
-<tr><td><a href="../#D454">Customer industry momentum</a><small>Lagged return of customer industries</small></td><td data-l="Formula"><code>sum over industries k of w_k*INDRET_k[-1m], with w_k = share of the own industry&#x27;s output sold to industry k in IO_TABLE</code></td><td data-l="Reference">Menzly and Ozbas (2010)</td></tr>
-<tr><td><a href="../#D455">Supplier industry momentum</a><small>Lagged return of supplier industries</small></td><td data-l="Formula"><code>sum over industries k of w_k*INDRET_k[-1m], with w_k = share of the own industry&#x27;s inputs bought from industry k in IO_TABLE</code></td><td data-l="Reference">Menzly and Ozbas (2010)</td></tr>
-</tbody></table>
-<h3>Peer and cross-asset links</h3>
-<table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
-<tr><td><a href="../#D456">Conglomerate (segment) momentum</a><small>Lagged return of single-segment peers</small></td><td data-l="Formula"><code>sum over segments s of (SEG_SALE_s / total) * INDRET_s, with INDRET_s from single-segment firms only</code></td><td data-l="Reference">Cohen and Lou (2012)</td></tr>
-<tr><td><a href="../#D457">Technology momentum</a><small>Return of firms with similar patent portfolios</small></td><td data-l="Formula"><code>sum over j of TECH_ij*RET_j[-1m] / sum over j of TECH_ij, with TECH_ij = correlation of patent class shares in PAT_CLASS</code></td><td data-l="Reference">Lee, Sun, Wang, Zhang (2019)</td></tr>
-<tr><td><a href="../#D458">Shared-analyst momentum</a><small>Return of firms covered by the same analysts</small></td><td data-l="Formula"><code>sum over j of n_ij*RET_j / sum over j of n_ij, with n_ij = number of analysts in ANALYST_LINK covering both firms</code></td><td data-l="Reference">Ali and Hirshleifer (2020)</td></tr>
-<tr><td><a href="../#D459">Geographic momentum</a><small>Return of firms with headquarters in the same area</small></td><td data-l="Formula"><code>avg of RET[-1m] over other firms with the same HQ_LOC</code></td><td data-l="Reference">Parsons, Sabbatucci, Titman (2020)</td></tr>
-<tr><td><a href="../#D460">Text-based peer momentum</a><small>Return of 10-K product-similarity peers</small></td><td data-l="Formula"><code>avg of RET over peers, weighted by TEXT_SIM</code></td><td data-l="Reference">Hoberg and Phillips (2018)</td></tr>
-<tr><td><a href="../#D461">Bond or credit momentum</a><small>Past corporate bond or CDS return of the issuer</small></td><td data-l="Formula"><code>BOND_TRI / BOND_TRI[-6m] - 1</code></td><td data-l="Reference">Gebhardt, Hvidkjaer, Swaminathan (2005)</td></tr>
-</tbody></table>
 <h2>Reversal</h2>
 <h3>Short-term reversal</h3>
 <table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
@@ -165,7 +143,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D467">Medium-term reversal</a><small>Return from month t-18 to t-13</small></td><td data-l="Formula"><code>TRI[-12m] / TRI[-18m] - 1</code></td><td data-l="Reference">De Bondt and Thaler (1985)</td></tr>
 <tr><td><a href="../#D470">Off-season return, years 2-5</a><small>Average other-month return, years 2-5</small></td><td data-l="Formula"><code>avg(RET of months t-60 to t-13, excluding multiples of 12)</code></td><td data-l="Reference">Heston and Sadka (2008)</td></tr>
 </tbody></table>
-<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
+<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="consumer-demand.html">Consumer demand</a> <a href="workforce-and-operations.html">Workforce and operations</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="option-implied.html">Option-implied</a> <a href="credit-markets.html">Credit markets</a> <a href="supply-chain.html">Supply chain</a> <a href="peer-and-industry-links.html">Peer and industry links</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a> <a href="structure-and-events.html">Structure and events</a></p>
 </div></main>
 <footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="../#method">Method and sources</a></p></div></footer>
 </body></html>

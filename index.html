@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open Wealth: stock signals and factor investing research</title>
-<meta name="claude:search" content="Website presenting a taxonomy of 692 stock return signals (factor zoo). Visitors open a tree of themes and categories, search and filter a signal table, and read a page per signal with formula, source and replication evidence. Deep green first screen with a radial tree.">
-<meta name="description" content="Open Wealth sorts 692 stock return signals (the factor zoo) into one taxonomy, with formulas, sources and evidence, and publishes articles on factor investing and backtests.">
+<meta name="claude:search" content="Website presenting a taxonomy of 726 stock return signals (factor zoo). Visitors open a tree of themes and categories, search and filter a signal table, and read a page per signal with formula, source and replication evidence. Deep green first screen with a radial tree.">
+<meta name="description" content="Open Wealth sorts 726 stock return signals (the factor zoo) into one taxonomy, with formulas, sources and evidence, and publishes articles on factor investing and backtests.">
 <link rel="canonical" href="https://open-wealth.ch/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Open Wealth","url":"https://open-wealth.ch/"}</script>
-<meta property="og:type" content="website"><meta property="og:url" content="https://open-wealth.ch/"><meta property="og:title" content="Open Wealth: stock signals and factor investing research"><meta property="og:description" content="692 stock signals in one taxonomy, with definitions, formulas and evidence.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://open-wealth.ch/"><meta property="og:title" content="Open Wealth: stock signals and factor investing research"><meta property="og:description" content="726 stock signals in one taxonomy, with definitions, formulas and evidence.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
 @font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -76,8 +76,8 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 
 <div data-v="factors">
 <section class="band hero"><div>
-<div><h1>692 stock signals in one taxonomy</h1>
-<p>Research and practice have produced hundreds of measures that claim to predict stock returns. This site sorts them into 16 themes and 63 categories, and gives each one a definition, a formula and, where it exists, the evidence.</p>
+<div><h1>726 stock signals in one taxonomy</h1>
+<p>Research and practice have produced hundreds of measures that claim to predict stock returns. This site sorts them into 22 themes and 77 categories, and gives each one a definition, a formula and, where it exists, the evidence.</p>
 <div class="bt"><a href="#taxonomy">Explore the taxonomy</a><a href="#signals">Search all signals</a></div></div>
 <div><svg id="rad" role="group" aria-label="Radial tree of all signals by theme"></svg>
 <p class="nt key"><i></i>Strong evidence: significant in the US, after the original study and outside the US (50 signals).<span class="wd"> Select a theme to list its signals.</span></p></div>
@@ -85,21 +85,21 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 
 <section class="band"><div>
 <h2>Only 50 signals pass every return test</h2>
-<p>Published replication returns exist for 247 of the 692 signals. The other 445 are not rated: that is missing evidence, not bad evidence.</p>
+<p>Published replication returns exist for 247 of the 726 signals. The other 479 are not rated: that is missing evidence, not bad evidence.</p>
 <div class="lg" id="lg"></div><div id="ev"></div></div></section>
 
 <section class="band soft"><div class="two">
 <div><h2>Every signal has one path</h2>
-<p>The tree runs from 4 broad groups down to the single signal. Percent operating accruals, for example, belongs to earnings quality and, more broadly, to quality.</p>
+<p>The tree runs from 7 broad groups down to the single signal. Percent operating accruals, for example, belongs to earnings quality and, more broadly, to quality.</p>
 <ol class="st" id="st"></ol>
-<p class="nt" style="margin-top:14px">381 signals also relate to a second or third theme. These links are kept as tags on each signal.</p></div>
+<p class="nt" style="margin-top:14px">430 signals also relate to a second or third theme. These links are kept as tags on each signal.</p></div>
 <div><h2>Signals that sit closer together also move together more</h2>
 <p>Average absolute correlation between US factor returns, by the deepest level two signals share.</p>
 <div id="co"></div>
-<p class="nt">Monthly JKP factor returns after removing the market, November 1971 to December 2024, for the 141 signals that have a JKP factor. The order is the same outside the US. This is not an independent test, because signals in one branch often share inputs.</p></div>
+<p class="nt">Monthly JKP factor returns after removing the market, November 1971 to December 2024, for the 141 signals that have a JKP factor. The order is the same outside the US. Signals from options, credit markets, company links and alternative data have no JKP factor and are not covered. This is not an independent test, because signals in one branch often share inputs.</p></div>
 </div></section>
 
-<section class="band"><div><h2>Four groups, by where the information comes from</h2><div class="gr" id="gr" style="margin-top:26px"></div></div></section>
+<section class="band"><div><h2>Seven groups, each answering one question about a stock</h2><div class="gr" id="gr" style="margin-top:26px"></div></div></section>
 </div>
 
 <div data-v="taxonomy" hidden><section class="band"><div>
@@ -114,7 +114,8 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <div class="ctl"><label class="s" for="q">Search<input type="search" id="q" placeholder="Name, measure, author or code"></label>
 <label for="th">Theme<select id="th"></select></label>
 <label for="ef">Predictive evidence<select id="ef"><option value="0">All</option><option value="1">Rated only</option><option value="3">Moderate or better</option><option value="4">Good or strong</option><option value="5">Strong only</option></select></label>
-<label for="dt">Data type<select id="dt"></select></label>
+<label for="dt">Data source<select id="dt"></select></label>
+<label for="mt">Method<select id="mt"><option value="">All</option><option value="F">Formula only</option><option value="A">AI model possible or needed</option></select></label>
 <label for="so">Sort by<select id="so"><option value="">Taxonomy order</option><option value="n">Name</option><option value="e">Predictive evidence</option><option value="s">Academic scrutiny</option></select></label>
 <button id="rs" type="button">Reset</button></div>
 <p class="nt"><span id="ct" aria-live="polite"></span> Download everything as <a href="signals.xlsx" download>Excel</a> or <a href="signals.csv" download>CSV</a>.</p>
@@ -128,16 +129,18 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <p>What the list covers, how the scores are built and where they should not be trusted.</p>
 <h2>What counts as a signal</h2>
 <p>A signal is a stock-level measure that research or practice links to future returns. Each row is one economic idea. Quarterly versions, different lookback windows and lagged denominators are listed as variants, not as separate signals.</p>
-<p>The starting points were the JKP Global Factor Data documentation (Jensen, Kelly and Pedersen), Open Source Asset Pricing (OAP), Dong (2026) and Swade et al. (2023), extended with replication studies, index and risk model methodologies and web research.</p>
+<p>The starting points were the JKP Global Factor Data documentation (Jensen, Kelly and Pedersen), Open Source Asset Pricing (OAP), Dong (2026) and Swade et al. (2023), extended with replication studies, index and risk model methodologies and web research. In December 2026, 34 signals from option and credit markets, company links, alternative data and macroeconomics were added from a separate literature search.</p>
 <h2>How the taxonomy is built</h2>
-<p>There are 4 groups, 16 themes, 63 categories and 90 optional sub-categories. Each signal has one primary theme, which sets its place in the tree, and up to two more as tags. Placement follows economic content and is a judgement, not a statistical result. Borders are soft, above all between Quality and Profitability.</p>
+<p>There are 7 groups, 22 themes, 77 categories and 83 optional sub-categories. Each signal has one primary theme, which sets its place in the tree, and up to two more as tags. Placement follows economic content and is a judgement, not a statistical result. Borders are soft, above all between Quality and Profitability.</p>
+<p>Each group answers one question about a stock. A signal is placed by what it says, not by where the data come from. Two labels on every signal cover the rest: the data source, such as accounts, options or alternative data, and the method, which shows whether an AI model that reads text or images can or must be used. 20 signals use alternative data, and for 14 signals an AI model is possible or needed.</p>
+<p>Macroeconomic variables such as interest rates or inflation are not signals here, because they are the same for every stock on a given date. Only the sensitivity of a stock to them is listed.</p>
 <p>Some returns disagree with the placement. Long-term reversal, for instance, sits in Momentum by construction, while its factor returns follow Value and Investment more closely.</p>
 <h2>Direction</h2>
-<p>Direction is the expected link between the signal and future stock returns. Plus means higher values are expected to predict higher returns, minus the opposite. It is open for 72 signals. For 204 signals the sign rests on economic reasoning only. Each signal page states the basis.</p>
+<p>Direction is the expected link between the signal and future stock returns. Plus means higher values are expected to predict higher returns, minus the opposite. It is open for 81 signals. For 204 signals the sign rests on economic reasoning only. Each signal page states the basis.</p>
 <h2>Academic scrutiny, 0 to 5</h2>
 <p>Counts how many of five replication efforts tested the signal: JKP, Open Source Asset Pricing, Hou-Xue-Zhang, Green-Hand-Zhang and McLean-Pontiff.</p>
 <table><thead><tr><th>Score</th><th>Rule</th><th>Signals</th></tr></thead><tbody>
-<tr><td>5</td><td>Tested in four or five</td><td>70</td></tr><tr><td>4</td><td>Tested in three</td><td>84</td></tr><tr><td>3</td><td>Tested in two</td><td>80</td></tr><tr><td>2</td><td>Tested in one</td><td>54</td></tr><tr><td>1</td><td>Only the study cited</td><td>162</td></tr><tr><td>0</td><td>No specific study recorded here for this exact signal</td><td>242</td></tr></tbody></table>
+<tr><td>5</td><td>Tested in four or five</td><td>70</td></tr><tr><td>4</td><td>Tested in three</td><td>84</td></tr><tr><td>3</td><td>Tested in two</td><td>80</td></tr><tr><td>2</td><td>Tested in one</td><td>54</td></tr><tr><td>1</td><td>Only the study cited</td><td>196</td></tr><tr><td>0</td><td>No specific study recorded here for this exact signal</td><td>242</td></tr></tbody></table>
 <h2>Predictive evidence, 1 to 5</h2>
 <p>Rates how well the signal held up in published replication returns, using t-values.</p>
 <table><thead><tr><th>Score</th><th>Rule</th><th>Signals</th></tr></thead><tbody>
@@ -146,12 +149,15 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td>3 Moderate</td><td>US t of at least 1.96 with further tests positive but not significant, or US t of 1 to 1.96 with one further test significant and none negative</td><td>51</td></tr>
 <tr><td>2 Weak</td><td>US t of at least 1, but the further tests do not support it</td><td>38</td></tr>
 <tr><td>1 None</td><td>US t below 1, or the opposite sign</td><td>34</td></tr>
-<tr><td>Not rated</td><td>No replication returns available</td><td>445</td></tr></tbody></table>
+<tr><td>Not rated</td><td>No replication returns available</td><td>479</td></tr></tbody></table>
 <p style="margin-top:16px">Where a JKP factor exists, the t-values are CAPM alphas computed from the published capped value-weighted factor returns: US from July 1963 to December 2023, and outside the US from 1990. Otherwise they come from the Open Source Asset Pricing summary table, which uses raw long-short returns, often equal-weighted, and has no test outside the US. Those signals cannot reach 5, and the two sources are not fully comparable.</p>
 
 <h2>Limits</h2>
 <ul><li>The list, mappings, formulas and scores were compiled with the help of an AI model and have not all been checked by hand.</li>
-<li>156 signals rest on general knowledge or practitioner definitions and were not checked against a source. For 16 more, the paper was found but not read.</li>
+<li>154 signals rest on general knowledge or practitioner definitions and were not checked against a source. For 16 more, the paper was found but not read.</li>
+<li>For most of the 34 signals added in December 2026, only the abstract of the paper was read. Their formulas are own formulations and were not compared with the full papers. None of them is rated.</li>
+<li>Option signals may owe much of their predictive power to stocks that are expensive to borrow (Muravyev, Pearson and Pollet, 2025).</li>
+<li>A language model may already know what happened after an old text was written, which can make a backtest of AI-based signals look too good (Glasserman and Lin, 2023).</li>
 <li>49 formulas are one representative version among several in use.</li>
 <li>The t-values are not adjusted for multiple testing or trading costs, and each signal is tested on its own.</li>
 <li>The rules that combine the tests into five levels are specific to this site.</li></ul>
@@ -165,7 +171,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <li>Public methodology documents from MSCI, Barra, S&amp;P, FTSE Russell and FactSet</li></ul>
 </div></section></div>
 </main>
-<footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p class="tl">Signals by theme: <a href="factors/value.html">Value</a> <a href="factors/quality.html">Quality</a> <a href="factors/profitability.html">Profitability</a> <a href="factors/growth.html">Growth</a> <a href="factors/investment.html">Investment</a> <a href="factors/intangibles.html">Intangibles</a> <a href="factors/momentum.html">Momentum</a> <a href="factors/volatility.html">Volatility</a> <a href="factors/size.html">Size</a> <a href="factors/liquidity.html">Liquidity</a> <a href="factors/seasonality.html">Seasonality</a> <a href="factors/sentiment.html">Sentiment</a> <a href="factors/positioning.html">Positioning</a> <a href="factors/sustainability.html">Sustainability</a> <a href="factors/macro-sensitivity.html">Macro sensitivity</a> <a href="factors/structure-and-events.html">Structure and events</a></p><p><a href="#method">Method and sources</a></p></div></footer>
+<footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p class="tl">Signals by theme: <a href="factors/value.html">Value</a> <a href="factors/quality.html">Quality</a> <a href="factors/profitability.html">Profitability</a> <a href="factors/growth.html">Growth</a> <a href="factors/investment.html">Investment</a> <a href="factors/intangibles.html">Intangibles</a> <a href="factors/consumer-demand.html">Consumer demand</a> <a href="factors/workforce-and-operations.html">Workforce and operations</a> <a href="factors/sentiment.html">Sentiment</a> <a href="factors/positioning.html">Positioning</a> <a href="factors/momentum.html">Momentum</a> <a href="factors/volatility.html">Volatility</a> <a href="factors/size.html">Size</a> <a href="factors/liquidity.html">Liquidity</a> <a href="factors/seasonality.html">Seasonality</a> <a href="factors/option-implied.html">Option-implied</a> <a href="factors/credit-markets.html">Credit markets</a> <a href="factors/supply-chain.html">Supply chain</a> <a href="factors/peer-and-industry-links.html">Peer and industry links</a> <a href="factors/sustainability.html">Sustainability</a> <a href="factors/macro-sensitivity.html">Macro sensitivity</a> <a href="factors/structure-and-events.html">Structure and events</a></p><p><a href="#method">Method and sources</a></p></div></footer>
 <script src="data.js"></script>
 <script>{
 const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -176,14 +182,18 @@ const root={k:'',s:'',ch:[],dep:-1},ix={};
 DATA.forEach(d=>{let n=root,k='';[...d.p,d.n].forEach((s,i)=>{if(!s)return;k+='/'+(i==4?d.i:s);let c=ix[k];if(!c){c=ix[k]={k,s,dep:i,ch:[],up:n,d:i==4?d:null};n.ch.push(c)}n=c})});
 const all=Object.values(ix);
 
-/* home: radial tree */
+/* home: radial tree, with short names where the full one does not fit */
+const SH={'Peer and industry links':'Peer links','Workforce and operations':'Workforce'};
 function radial(){const S=$('rad'),W=S.clientWidth;if(!W)return;const small=W<520,m=small?10:112,R=Math.min(W/2-m,small?400:270),H=2*R+(small?24:52),cx=W/2,cy=H/2,gap=5;
  const N=DATA.length+gap*themes.length,L=[.2,.4,.6,.8,1].map(x=>x*R);let i=0,last=null;
  const pos=n=>{if(n.d){if(last&&last!=n.d.p[1])i+=gap;last=n.d.p[1];n.a=((i++)/N-.13)*2*Math.PI}else{n.ch.forEach(pos);n.a=(n.ch[0].a+n.ch[n.ch.length-1].a)/2}};root.ch.forEach(pos);
- const xy=(a,r)=>(cx+r*Math.sin(a)).toFixed(1)+' '+(cy-r*Math.cos(a)).toFixed(1);let p=['','','','',''],dots='',lab='';
+ const xy=(a,r)=>(cx+r*Math.sin(a)).toFixed(1)+' '+(cy-r*Math.cos(a)).toFixed(1);let p=['','','','',''],dots='',lab='';const lb=[];
  all.forEach(n=>{const r=L[n.dep],u=n.up,r0=u==root?0:L[u.dep],a0=u==root?n.a:u.a,mid=(r+r0)/2;p[n.dep]+=`M${xy(a0,r0)}C${xy(a0,mid)} ${xy(n.a,mid)} ${xy(n.a,r)}`;
   if(n.d){const s=n.d.e==5;dots+=`<circle cx="${xy(n.a,r).split(' ')[0]}" cy="${xy(n.a,r).split(' ')[1]}" r="${s?(small?2.8:4):(small?1:1.5)}" fill="${s?'#ff6f59':'#e6f5c8'}"/>`}
-  if(n.dep==1&&!small){const [x,y]=xy(n.a,R+12).split(' '),q=Math.sin(n.a);lab+=`<a href="#${slug(n.s)}"><text x="${x}" y="${y}" text-anchor="${q>.12?'start':q<-.12?'end':'middle'}">${E(n.s)}</text></a>`}});
+  if(n.dep==1&&!small)lb.push({n,q:Math.sin(n.a),y:cy-(R+12)*Math.cos(n.a)})});
+ /* labels on one side keep 16px distance: start at the top or bottom and move the next ones towards the middle, along the circle */
+ for(const right of[true,false])for(const low of[true,false]){let y0=null;lb.filter(l=>(l.q>0)==right&&(l.y>cy)==low).sort((a,b)=>low?b.y-a.y:a.y-b.y).forEach(l=>{if(y0!==null)l.y=low?Math.min(l.y,y0-16):Math.max(l.y,y0+16);y0=l.y;l.x=cx+(right?1:-1)*Math.sqrt(Math.max(0,(R+12)**2-(l.y-cy)**2))})}
+ lab=lb.map(l=>`<a href="#${slug(l.n.s)}" aria-label="${E(l.n.s)}"><text x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="${l.q>.12?'start':l.q<-.12?'end':'middle'}">${E(SH[l.n.s]||l.n.s)}</text></a>`).join('');
  S.setAttribute('height',H);S.innerHTML=p.map((d,j)=>`<path d="${d}" fill="none" stroke="#e6f5c8" stroke-opacity="${[.95,.85,.65,.45,.28][j]}" stroke-width="${[4,2.6,1.5,1,.7][j]}"/>`).join('')+dots+lab}
 /* home: evidence, path, correlation, groups */
 $('lg').innerHTML=[5,4,3,2,1,0].map(e=>`<span><i style="background:var(--e${e})"></i>${EV[e]}</span>`).join('');
@@ -191,7 +201,7 @@ $('lg').innerHTML=[5,4,3,2,1,0].map(e=>`<span><i style="background:var(--e${e})"
 $('ev').innerHTML=c.sort((a,b)=>b[2][0]-a[2][0]||b[1]-a[1]).map(([t,n,k])=>`<a class="row" href="#${slug(t)}" aria-label="${E(t)}: ${k[0]} strong of ${n} signals"><span>${E(t)}</span><span class="sb">${k.map((v,j)=>v?`<i title="${EV[5-j]}: ${v}" style="width:${v/mx*82}%;background:var(--e${5-j})"></i>`:'').join('')}<em>${k[0]} of ${n}</em></span></a>`).join('')+'<p class="nt" style="margin-top:12px">The figure beside each bar is the number of strong signals out of all signals in the theme.</p>'}
 $('st').innerHTML=[...by.D163.p,by.D163.n].filter(Boolean).map((s,i)=>`<li style="--k:${i}"><small>${['Group','Theme','Category','Sub-category','Signal'][i]}</small>${i==4?`<a href="#D163">${E(s)}</a>`:E(s)}</li>`).join('');
 $('co').innerHTML=CORR.map(([t,v])=>`<div class="cb"><span>${E(t)}</span><i style="width:${v/.6*100}%"></i><b>${v.toFixed(2)}</b></div>`).join('');
-const GT={'Fundamentals':'Company accounts, in some cases compared with the share price.','Price and trading':'Past prices, returns and trading volume.','Expectations and positioning':'What analysts, investors and other market participants think and do.','Context and exposures':'The setting of the firm: sustainability, sensitivity to the economy, structure and events.'};
+const GT={'Fundamentals':'What is the company worth, and how good is it?','Business activity':'How is business going right now, before the next report?','Expectations and positioning':'What do analysts and investors think, and what do they hold?','Price and trading':'How has the stock itself behaved?','Option and credit markets':'What do other markets price in for the same company?','Economic links':'What is happening at customers, suppliers and peers?','Exposures and context':'Which outside forces is the stock sensitive to?'};
 $('gr').innerHTML=root.ch.map(g=>`<div><b>${DATA.filter(d=>d.p[0]==g.s).length}</b><h3>${E(g.s)}</h3><p>${E(GT[g.s]||'')}</p><p>${g.ch.map(t=>`<a href="#${slug(t.s)}">${E(t.s)}</a>`).join(', ')}</p></div>`).join('');
 
 /* taxonomy tree */
@@ -210,7 +220,7 @@ function draw(){
  rows.sort((a,b)=>a.y-b.y||a.dep-b.dep);
  rows.forEach(n=>{const lead=n.dep>=3||narrow?14:0;let s=n.s;cv.font=(n.dep<2?'600 ':'')+'14px Inter,system-ui,sans-serif';
   const ct=!n.d,room=(narrow?W:n.dep==4?W:X[n.dep+1]-12)-xs(n)-lead-(n.d?6:34);let L=[s];
-  if(cv.measureText(s).width>(n.dep||narrow?room:95)){if(n.dep==0&&!narrow&&s.includes(' ')){const w=s.split(' ');L=[w.slice(0,-1).join(' '),w[w.length-1]]}else if(n.dep||narrow){while(cv.measureText(s+'…').width>room)s=s.slice(0,-1);L=[s.trimEnd()+'…']}}
+  if(cv.measureText(s).width>(n.dep||narrow?room:95)){if(!narrow&&s.includes(' ')&&(n.dep==0||n.dep==1&&isO(n)&&vis(n).length>1)){const w=s.split(' ');L=[w.slice(0,-1).join(' '),w[w.length-1]]}else if((n.dep||narrow)&&cv.measureText(s).width>room){while(cv.measureText(s+'…').width>room)s=s.slice(0,-1);L=[s.trimEnd()+'…']}}
   n.w=lead+Math.max(...L.map((t,i)=>cv.measureText(t).width+(n.d||i<L.length-1?0:6+String(n.c).length*8)));
   const on=pa.has(n.k),x=xs(n),two=L.length>1;
   h+=`<g class="n d${n.dep}" tabindex="0" role="${n.d?'link':'button'}" ${n.d?'':`aria-expanded="${isO(n)}"`} data-k="${E(n.k)}" aria-label="${E(LN[n.dep]+': '+n.s+(n.d?'':', '+n.c+' signals'))}"><title>${E(n.s)}</title><rect x="${x-4}" y="${n.y-(two?20:11)}" width="${n.w+8}" height="${two?40:22}" fill="${on?'var(--hl)':'var(--bg)'}"/>`+
@@ -233,21 +243,21 @@ const HD=['Signal','Theme and category','Direction','Scrutiny (0\u20115)','Predi
 $('hd').innerHTML=HD.map(t=>`<th scope="col">${t}</th>`).join('');
 $('th').innerHTML='<option value="">All themes</option>'+root.ch.map(g=>`<optgroup label="${E(g.s)}">${g.ch.map(t=>`<option>${E(t.s)}</option>`).join('')}</optgroup>`).join('');
 $('dt').innerHTML='<option value="">All</option>'+[...new Set(DATA.map(d=>d.y))].sort().map(t=>`<option>${E(t)}</option>`).join('');
-const txt=new Map(DATA.map(d=>[d,[d.i,d.n,d.f,d.c,d.j,d.a,...d.p,...(d.o||[]),d.q].join(' ').toLowerCase()]));
-function table(){const w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),t=$('th').value,e=+$('ef').value,y=$('dt').value,o=$('so').value;
- const r=DATA.filter(d=>w.every(x=>txt.get(d).includes(x))&&(!t||d.p[1]==t)&&d.e>=e&&(!y||d.y==y));
+const txt=new Map(DATA.map(d=>[d,[d.i,d.n,d.f,d.c,d.j,d.a,d.y,...d.p,...(d.o||[]),d.q].join(' ').toLowerCase()]));
+function table(){const w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),t=$('th').value,e=+$('ef').value,y=$('dt').value,mt=$('mt').value,o=$('so').value;
+ const r=DATA.filter(d=>w.every(x=>txt.get(d).includes(x))&&(!t||d.p[1]==t)&&d.e>=e&&(!y||d.y==y)&&(!mt||(d.m=='Formula')==(mt=='F')));
  if(o)r.sort((a,b)=>o=='n'?a.n.localeCompare(b.n):b[o]-a[o]);
  $('ct').textContent=r.length==DATA.length?`${r.length} signals.`:`${r.length} of ${DATA.length} signals.`;
  $('tb').innerHTML=r.slice(0,lim).map(d=>{const c=[`<a href="#${d.i}">${E(d.n)}</a><small>${E(d.f)}</small>`,`<span>${E(d.p[1])}<small>${E(d.p[2]+(d.p[3]?' › '+d.p[3]:''))}</small></span>`,dir[d.d],d.s,`<span class="pill e${d.e}">${EV[d.e]}</span>`];if(PR)c.push(d.r);return'<tr>'+c.map((x,i)=>`<td data-l="${HD[i]}">${x}</td>`).join('')+'</tr>'}).join('')||`<tr><td colspan="${HD.length}">No signal matches these filters.</td></tr>`;
  $('mo').hidden=r.length<=lim}
-for(const i of['q','th','ef','dt','so'])$(i).addEventListener('input',()=>{lim=50;table()});
-$('mo').onclick=()=>{lim+=100;table()};$('rs').onclick=()=>{for(const i of['q','th','dt','so'])$(i).value='';$('ef').value='0';lim=50;table()};
+for(const i of['q','th','ef','dt','mt','so'])$(i).addEventListener('input',()=>{lim=50;table()});
+$('mo').onclick=()=>{lim+=100;table()};$('rs').onclick=()=>{for(const i of['q','th','dt','mt','so'])$(i).value='';$('ef').value='0';lim=50;table()};
 
 /* signal page */
 function signal(d){const mx=Math.max(4,...(d.t||[]).map(v=>Math.abs(v??0)))*1.05,neg=(d.t||[]).some(v=>v<0),z=neg?50:0,sc=(neg?50:100)/mx;
  const f=(k,v)=>v===undefined?'':`<dt>${k}</dt><dd>${E(v)}</dd>`;
  $('sg').innerHTML=`<p class="cr"><a href="#taxonomy">Taxonomy</a> › ${E(d.p[0])} › <a href="#${slug(d.p[1])}">${E(d.p[1])}</a> › ${d.p.slice(2).filter(Boolean).map(E).join(' › ')}</p><h1>${E(d.n)}</h1><p style="font-size:18px">${E(d.f)}</p>
- <div class="two" style="margin-top:28px"><div><h2>Formula</h2><p class="fx">${E(d.x)}</p><dl>${d.v?`<dt>Input measures</dt><dd>${d.v.split('; ').map(E).join('<br>')}</dd>`:''}${f('Formula basis',d.fb)}${f('Data type',d.y)}${f('Universe',d.u)}${f('Reference',d.c)}${f('Found in',d.w)}${f('Source check',d.k)}${f('JKP code',d.j)}${f('Open Source Asset Pricing code',d.a)}${f('Notes',d.q)}</dl></div>
+ <div class="two" style="margin-top:28px"><div><h2>Formula</h2><p class="fx">${E(d.x)}</p><dl>${d.v?`<dt>Input measures</dt><dd>${d.v.split('; ').map(E).join('<br>')}</dd>`:''}${f('Formula basis',d.fb)}${f('Data source',d.y)}${f('Method',d.m)}${f('Universe',d.u)}${f('Reference',d.c)}${f('Found in',d.w)}${f('Source check',d.k)}${f('JKP code',d.j)}${f('Open Source Asset Pricing code',d.a)}${f('Notes',d.q)}</dl></div>
  <div><h2>Evidence</h2><p><span class="pill e${d.e}">${EV[d.e]}</span></p>${d.t?['US, full sample','US, after study','Outside the US'].map((t,i)=>{const v=d.t[i];return`<div class="tv"><span>${t}</span>${v==null?'<span class="nt">Not tested</span><b></b>':`<div><i style="left:${v<0?z+v*sc:z}%;width:${Math.abs(v)*sc}%"></i><u style="left:${z+1.96*sc}%"></u></div><b>${v.toFixed(1).replace('-','−')}</b>`}</div>`}).join('')+`<p class="nt">t-values in the ${d.d=='Open'?'direction the library uses':'listed direction'}. The line marks 1.96. Source: ${d.ts=='JKP'?'JKP factor returns, CAPM alphas':'Open Source Asset Pricing, raw long-short returns'}. They test the library version of the signal.</p>`:'<p>No replication returns were available. This is missing evidence, not bad evidence.</p>'}
  <dl style="margin-top:22px">${f('Direction',dir[d.d])}${f('Direction basis',d.db)}${f('Academic scrutiny',d.s+' of 5')}${f('Replication studies',d.rs)}${PR?f('Implementation priority',d.r+' of 5'):''}${f('Also relates to',d.o?.join(', '))}</dl></div></div>`;
  const nb=DATA.filter(x=>x!=d&&x.p.join()==d.p.join());$('nh').textContent=nb.length?'Also in '+(d.p[3]||d.p[2]):'No other signal shares this branch';$('nb').innerHTML=nb.map(x=>`<li><a href="#${x.i}">${E(x.n)}</a></li>`).join('')}

@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Structure and events: 19 stock signals with formulas | Open Wealth</title>
-<meta name="description" content="19 structure and events signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
+<title>Structure and events: 18 stock signals with formulas | Open Wealth</title>
+<meta name="description" content="18 structure and events signals from academic research and practice, each with a definition, a formula and, where known, a reference.">
 <link rel="canonical" href="https://open-wealth.ch/factors/structure-and-events.html">
-<meta property="og:type" content="website"><meta property="og:title" content="Structure and events: 19 stock signals with formulas"><meta property="og:description" content="19 structure and events signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/structure-and-events.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Structure and events: 18 stock signals with formulas"><meta property="og:description" content="18 structure and events signals from academic research and practice, each with a definition, a formula and, where known, a reference."><meta property="og:url" content="https://open-wealth.ch/factors/structure-and-events.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Structure and events signals", "url": "https://open-wealth.ch/factors/structure-and-events.html", "isPartOf": {"@type": "WebSite", "name": "Open Wealth", "url": "https://open-wealth.ch/"}}</script>
 <style>
@@ -64,9 +64,9 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 </style></head><body>
 <nav aria-label="Main"><div><a href="../#factors"><b>Open Wealth</b></a><span><a href="../#about">About me</a><a href="../#factors" aria-current="page">Factors</a><a href="../#blogs">Blogs</a></span></div></nav>
 <main class="band"><div class="wide">
-<p class="cr"><a href="../#factors">Factors</a> › Context and exposures</p>
+<p class="cr"><a href="../#factors">Factors</a> › Exposures and context</p>
 <h1>Structure and events signals</h1>
-<p>19 structure and events signals from academic research and practice, sorted into Industry structure, Corporate events and Listing status. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
+<p>18 structure and events signals from academic research and practice, sorted into Industry structure, Corporate events and Listing status. Each signal has a definition and a formula, and a reference where one is known. Select a signal to see its evidence.</p>
 <p><a href="../#theme-structure-and-events">Search and filter these signals</a></p>
 <h2>Industry structure</h2>
 <h3>Competition and concentration</h3>
@@ -74,7 +74,6 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D681">Industry concentration (sales)</a><small>Herfindahl index of industry sales</small></td><td data-l="Formula"><code>avg(sum over firms of (SALE_i / IND_SALE)^2, 3y)</code></td><td data-l="Reference">Hou and Robinson (2006)</td></tr>
 <tr><td><a href="../#D682">Industry concentration (assets or equity)</a><small>Herfindahl index of industry assets or book equity</small></td><td data-l="Formula"><code>avg(sum over firms of (AT_i / IND_AT)^2, 3y). Equity version: BE in place of AT</code></td><td data-l="Reference">Hou and Robinson (2006)</td></tr>
 <tr><td><a href="../#D683">Product market fluidity or competition</a><small>Text-based competitive threat</small></td><td data-l="Formula"><code>cosine similarity between the change in rivals&#x27; product words and the firm&#x27;s own product words, from PROD_TEXT</code></td><td data-l="Reference">Hoberg, Phillips, Prabhala (2014)</td></tr>
-<tr><td><a href="../#D684">Customer concentration</a><small>Concentration of sales across customers</small></td><td data-l="Formula"><code>sum over customers j of (CUST_SALE_j / SALE)^2</code></td><td data-l="Reference">Patatoukas (2012)</td></tr>
 </tbody></table>
 <h3>Firm scope and mobility</h3>
 <table class="stack"><thead><tr><th scope="col">Signal</th><th scope="col">Formula</th><th scope="col">Reference</th></tr></thead><tbody>
@@ -104,7 +103,7 @@ footer{background:var(--deep);color:#dcebe3;padding:32px max(5vw,16px);font-size
 <tr><td><a href="../#D680">Index addition or deletion</a><small>Recent or expected index membership change</small></td><td data-l="Formula"><code>I(IDX_CHG = addition in the window) - I(IDX_CHG = deletion in the window)</code></td><td data-l="Reference">Shleifer (1986)</td></tr>
 <tr><td><a href="../#D687">Exchange switch</a><small>1 if recently moved to a larger exchange</small></td><td data-l="Formula"><code>I(EXCH changed from Nasdaq or AMEX to NYSE, or from Nasdaq to AMEX, in the last 12 months)</code></td><td data-l="Reference">Dharan and Ikenberry (1995)</td></tr>
 </tbody></table>
-<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a></p>
+<h2>Other themes</h2><p class="th"><a href="value.html">Value</a> <a href="quality.html">Quality</a> <a href="profitability.html">Profitability</a> <a href="growth.html">Growth</a> <a href="investment.html">Investment</a> <a href="intangibles.html">Intangibles</a> <a href="consumer-demand.html">Consumer demand</a> <a href="workforce-and-operations.html">Workforce and operations</a> <a href="sentiment.html">Sentiment</a> <a href="positioning.html">Positioning</a> <a href="momentum.html">Momentum</a> <a href="volatility.html">Volatility</a> <a href="size.html">Size</a> <a href="liquidity.html">Liquidity</a> <a href="seasonality.html">Seasonality</a> <a href="option-implied.html">Option-implied</a> <a href="credit-markets.html">Credit markets</a> <a href="supply-chain.html">Supply chain</a> <a href="peer-and-industry-links.html">Peer and industry links</a> <a href="sustainability.html">Sustainability</a> <a href="macro-sensitivity.html">Macro sensitivity</a></p>
 </div></main>
 <footer><div><p><b>Open Wealth</b><br>For research and education only. Nothing here is investment advice or an offer, and past factor returns do not guarantee future results.</p><p><a href="../#method">Method and sources</a></p></div></footer>
 </body></html>
